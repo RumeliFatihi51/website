@@ -291,4 +291,243 @@ CSS = '''
   gap:60px
 }
 .copy p{
-  
+  margin-bottom:20px;
+  font-size:19px;
+  color:var(--muted)
+}
+ .rows{
+  border-top:1px solid var(--line)
+}
+ .item{
+  display:grid;
+  grid-template-columns:65px 1fr auto;
+  gap:20px;
+  padding:23px 0;
+  border-bottom:1px solid var(--line);
+  align-items:start
+}
+.item p{
+  color:var(--muted);
+  font-size:14px
+}
+.item strong{
+  font-size:20px;
+  font-weight:550
+}
+.skills{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:30px;
+  margin-top:30px
+}
+.skills div{
+  border-top:1px solid var(--line);
+  padding-top:20px
+}
+.skills p{
+  color:var(--muted);
+  margin-top:12px
+}
+.search{
+  background:var(--panel);
+  color:var(--fg);
+  border:1px solid var(--line);
+  padding:12px;
+  width:min(100%,300px)
+}
+ .contact h2{
+  max-width:900px;
+  margin:20px 0 35px
+}
+.contact .links{
+  justify-content:flex-start
+}
+ footer{
+  padding:32px 0;
+  color:var(--muted);
+  display:flex;
+  justify-content:space-between;
+  gap:20px;
+  font-size:12px
+}
+.detail{
+  padding:70px 0
+}
+.detail h1{
+  font-size:clamp(55px,10vw,130px)
+}
+ .detail .visual{
+  max-height:650px;
+  margin:40px 0
+}
+.detail .lead{
+  max-width:900px
+}
+.gallery{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:16px
+}
+.gallery img{
+  width:100%;
+  aspect-ratio:4/3;
+  object-fit:cover
+}
+.empty{
+  color:var(--muted);
+  padding:28px 0
+}
+.js .reveal{
+  opacity:0;
+  transform:translateY(12px);
+  transition:opacity .55s,transform .55s
+}
+.js .reveal.visible{
+  opacity:1;
+  transform:none
+}
+ [hidden]{
+  display:none!important
+}
+ @media(max-width:800px){
+  nav{
+  display:none;
+  position:absolute;
+  top:76px;
+  left:0;
+  right:0;
+  padding:24px 5%;
+  background:var(--bg);
+  flex-direction:column;
+  border-bottom:1px solid var(--line)
+}
+nav.open{
+  display:flex
+}
+.menu{
+  display:block
+}
+.hero{
+  padding:70px 0 40px;
+  min-height:60vh
+}
+.hero-bottom,.split,.projects,.project:first-child{
+  grid-template-columns:1fr;
+  gap:24px
+}
+.links{
+  justify-content:flex-start
+}
+.section-head{
+  align-items:start;
+  flex-direction:column
+}
+.skills,.gallery{
+  grid-template-columns:1fr
+}
+.item{
+  grid-template-columns:35px 1fr
+}
+.item> :last-child{
+  grid-column:2
+}
+.strip{
+  flex-wrap:wrap
+}
+section{
+  padding:55px 0
+}
+.nav{
+  gap:8px
+}
+.brand{
+  font-size:20px
+}
+.controls button{
+  padding:7px
+}
+.hero h1{
+  font-size:clamp(54px,13vw,100px)
+}
+
+}
+ @media(prefers-reduced-motion:reduce){
+  *,*:before,*:after{
+  scroll-behavior:auto!important;
+  transition:none!important
+}
+.js .reveal{
+  opacity:1;
+  transform:none
+}
+
+}
+
+'''
+JS = '''
+let lang=localStorage.getItem('portfolio-lang')||'en';
+function language(){document.documentElement.lang=lang;document.querySelectorAll('[data-en]').forEach(x=>x.textContent=x.dataset[lang]);document.querySelector('#language').textContent=lang==='en'?'TR':'EN';let q=document.querySelector('#search');if(q)q.placeholder=lang==='en'?'Search projects…':'Proje ara…'}
+function theme(t){document.documentElement.dataset.theme=t;localStorage.setItem('portfolio-theme',t);document.querySelector('#theme').textContent=t==='dark'?'☀':'☾'}
+language();theme(localStorage.getItem('portfolio-theme')||'dark');
+document.querySelector('#language').onclick=()=>{lang=lang==='en'?'tr':'en';localStorage.setItem('portfolio-lang',lang);language()};
+document.querySelector('#theme').onclick=()=>theme(document.documentElement.dataset.theme==='dark'?'light':'dark');
+let menu=document.querySelector('#menu'), nav=document.querySelector('nav');menu.onclick=()=>{let open=nav.classList.toggle('open');menu.setAttribute('aria-expanded',open)};nav.querySelectorAll('a').forEach(a=>a.onclick=()=>{nav.classList.remove('open');menu.setAttribute('aria-expanded','false')});
+let q=document.querySelector('#search');if(q)q.oninput=()=>{let n=0;document.querySelectorAll('.project').forEach(x=>{x.hidden=!x.dataset.search.toLowerCase().includes(q.value.trim().toLowerCase());if(!x.hidden)n++});document.querySelector('#no-results').hidden=n!==0};
+if('IntersectionObserver' in window){document.documentElement.classList.add('js');let observer=new IntersectionObserver(entries=>entries.forEach(x=>{if(x.isIntersecting){x.target.classList.add('visible');observer.unobserve(x.target)}}),{threshold:.08});document.querySelectorAll('.reveal').forEach(x=>observer.observe(x))}
+'''
+def shell(title, body, description='Engineering, robotics, software and scientific exploration.'):
+    nav=''.join(f'<a href="/#'+id+'">'+bi(en,tr)+'</a>' for id,en,tr in [('projects','Projects','Projeler'),('about','About','Hakkımda'),('lab','Lab','Laboratuvar'),('achievements','Experience','Deneyim'),('contact','Contact','İletişim')])
+    return f'''<!doctype html><html lang="en" data-theme="dark"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="{e(description)}"><meta property="og:title" content="{e(title)}"><meta property="og:description" content="{e(description)}"><meta property="og:type" content="website"><title>{e(title)}</title><style>{CSS}</style></head><body><header><div class="wrap nav"><a class="brand" href="/">{e(NAME)}<small>.</small></a><nav aria-label="Main navigation">{nav}</nav><div class="controls"><button id="language" aria-label="Change language">TR</button><button id="theme" aria-label="Toggle theme">☀</button><button class="menu" id="menu" aria-label="Menu" aria-expanded="false">☰</button></div></div></header><main class="wrap">{body}</main><footer class="wrap"><span>© {e(NAME)} · 2026</span><a href="#">{bi('Back to top ↑','Başa dön ↑')}</a></footer><script>{JS}</script></body></html>'''
+def home():
+    cards=''
+    for i,p in enumerate(PROJECTS):
+        url='/projects/'+p['id']
+        cards+=f'''<article class="project reveal" data-search="{e(' '.join([p['name'],p['category'],p['en'],p['tr']]))}"><a class="visual" style="display:block" href="{url}" aria-label="{e(p['name'])}">{art(p,i)}</a><div class="project-info"><div class="meta">0{i+1} / {e(p['category'])} · {bi(p['status'],p['status_tr'])}</div><h3><a href="{url}">{e(p['name'])}</a></h3><p>{bi(p['en'],p['tr'])}</p><a class="link" href="{url}">{bi('View project ↗','Projeyi incele ↗')}</a></div></article>'''
+    notes=''.join(f'<div class="item"><span class="index">{n}</span><div><strong>{bi(en,tr)}</strong><p>{bi(desc,dt)}</p></div><span class="meta">{e(status)}</span></div>' for n,en,tr,status,desc,dt in NOTES)
+    achievements=''.join(f'<div class="item"><span class="index">{e(year)}</span><div><strong>{e(event)}</strong><p>{bi(en,tr)}</p></div></div>' for year,event,en,tr in ACHIEVEMENTS)
+    contacts=''.join(f'<a class="link" href="{e(url)}">{name} ↗</a>' for name,url in [('Email','mailto:'+EMAIL if EMAIL else ''),('GitHub',GITHUB),('LinkedIn',LINKEDIN)] if url)
+    gallery=''.join(f'<figure><img loading="lazy" src="{e(url)}" alt="{e(name)}"><figcaption>{e(name)}</figcaption></figure>' for name,url in GALLERY)
+    return shell(NAME+' — Engineering & Exploration', f'''
+<div class="hero">{label('Independent builder / Student / Türkiye','Bağımsız geliştirici / Öğrenci / Türkiye')}<h1>{bi('Ideas into','Fikirden')}<span class="outline">{bi('systems.','sisteme.')}</span></h1><div class="hero-bottom"><p class="lead">{bi('Exploring robotics, software and science through engineering and experimentation.','Robotik, yazılım ve bilimi mühendislik ve deneyler yoluyla keşfediyorum.')}</p><div class="links"><a class="link" href="#projects">{bi('Explore my work ↘','Çalışmalarım ↘')}</a><a class="link" href="#about">{bi('About me ↗','Hakkımda ↗')}</a></div></div></div>
+<div class="strip meta"><span><i class="dot"></i>{bi('Currently building / AgroMax','Güncel çalışma / AgroMax')}</span><span>Robotics · Software · Science</span><span>Portfolio / 2026</span></div>
+<section id="projects"><div class="section-head"><div>{label('01 / Selected work','01 / Seçili çalışmalar')}<h2>{bi('Projects.','Projeler.')}</h2></div><input class="search" id="search" type="search" aria-label="Search projects"></div><div class="projects">{cards}</div><p id="no-results" hidden>{bi('No matching projects.','Eşleşen proje yok.')}</p></section>
+<section id="about" class="split reveal"><div>{label('02 / About','02 / Hakkımda')}<h2>{bi('Curiosity comes first.','Önce merak.')}</h2></div><div class="copy"><p>{bi('I am a student interested in engineering, technology and turning ideas into real systems. My interests span robotics, software, scientific exploration and entrepreneurship.','Mühendislik, teknoloji ve fikirleri gerçek sistemlere dönüştürmekle ilgilenen bir öğrenciyim. Robotik, yazılım, bilimsel keşif ve girişimcilik ilgi alanlarım arasında.')}</p><p>{bi('I enjoy learning by designing, testing and rebuilding. I want to connect different disciplines and work on technologies that address real problems.','Tasarlayarak, test ederek ve yeniden geliştirerek öğrenmeyi seviyorum. Farklı disiplinleri bir araya getirerek gerçek sorunlara çözüm üreten teknolojiler üzerinde çalışmak istiyorum.')}</p></div></section>
+<section id="skills" class="reveal">{label('03 / Technical interests','03 / Teknik ilgi alanları')}<h2>{bi('Tools & disciplines.','Araçlar ve disiplinler.')}</h2><div class="skills"><div><h3>Software</h3><p>Python · Data analysis · Simulation</p></div><div><h3>Engineering</h3><p>Robotics · CAD · UAV · Electronics</p></div><div><h3>Research</h3><p>Remote sensing · Physics · Astronomy</p></div></div></section>
+<section id="lab" class="reveal"><div class="section-head"><div>{label('04 / Research & ideas','04 / Araştırma ve fikirler')}<h2>Lab notes.</h2></div><span class="meta">{bi('Exploration / not published research','Keşif / yayımlanmış araştırma değil')}</span></div><div class="rows">{notes}</div></section>
+<section id="achievements" class="reveal">{label('05 / Experience & competitions','05 / Deneyim ve yarışmalar')}<h2>{bi('The journey.','Yolculuk.')}</h2><div class="rows" style="margin-top:32px">{achievements}</div></section>
+<section id="focus" class="split reveal"><div>{label('06 / Current focus','06 / Güncel odak')}<h2>{bi('In progress.','Geliştirme sürecinde.')}</h2></div><div class="copy"><p>{bi('AgroMax: exploring how satellite data and UAV observations can support field monitoring and agricultural decision-making.','AgroMax: uydu verileri ve İHA gözlemlerinin tarla takibini ve tarımsal kararları nasıl destekleyebileceğini araştırıyorum.')}</p><p>{bi('Next direction: TerraOS, automated inspection missions and field visualization.','Sonraki hedef: TerraOS, otomatik inceleme görevleri ve tarla görselleştirme.')}</p></div></section>
+{f'<section id="gallery">{label("07 / Archive","07 / Arşiv")}<h2>Gallery.</h2><div class="gallery">{gallery}</div></section>' if gallery else ''}
+<section id="contact" class="contact reveal">{label('07 / Contact','07 / İletişim')}<h2>{bi('Have an interesting idea? Let’s talk.','İlginç bir fikrin mi var? Konuşalım.')}</h2><p class="lead">{bi('Open to meaningful projects, research and collaboration.','Anlamlı projelere, araştırmalara ve iş birliklerine açığım.')}</p><div class="links" style="margin-top:28px">{contacts or bi('Public contact links will be added here.','Herkese açık iletişim bağlantıları buraya eklenecek.')}</div></section>''')
+def detail(p,i):
+    return shell(p['name']+' — '+NAME, f'''<article class="detail"><a class="link" href="/#projects">{bi('← All projects','← Tüm projeler')}</a><div style="margin-top:45px">{label(p['category'],p['category'])}<h1>{e(p['name'])}</h1><p class="lead">{bi(p['en'],p['tr'])}</p><div class="meta" style="margin-top:20px">{bi(p['status'],p['status_tr'])}</div></div><div class="visual">{art(p,i)}</div><section class="split"><h2>{bi('The problem.','Problem.')}</h2><div class="copy"><p>{bi(p['problem'],p['problem_tr'])}</p></div></section><section class="split"><h2>{bi('The approach.','Yaklaşım.')}</h2><div class="copy"><p>{bi(p['approach'],p['approach_tr'])}</p></div></section><section class="split"><h2>{bi('Technical focus.','Teknik odak.')}</h2><p class="lead">{e(p['tech'])}</p></section><section><h2>{bi('Next steps.','Sonraki adımlar.')}</h2><p style="margin-top:18px;color:var(--muted)">{bi('Development logs, real prototype images and verified results can be added as work progresses.','Çalışmalar ilerledikçe geliştirme kayıtları, gerçek prototip görselleri ve doğrulanmış sonuçlar eklenebilir.')}</p></section></article>''',p['en'])
+def pages():
+    return {'/':home(), **{'/projects/'+p['id']:detail(p,i) for i,p in enumerate(PROJECTS)}}
+def export():
+    root=Path('portfolio_export'); root.mkdir(exist_ok=True)
+    for route,html in pages().items():
+        target=root/route.lstrip('/')/'index.html';target.parent.mkdir(parents=True,exist_ok=True);target.write_text(html,encoding='utf-8')
+    print('Exported:',root.resolve())
+class Handler(BaseHTTPRequestHandler):
+    def do_GET(self):
+        path=urlsplit(self.path).path.rstrip('/') or '/'; page=pages().get(path)
+        status=200 if page else 404
+        if page is None: page=shell('Not found', '<section><h2>404</h2><a href="/">Return home</a></section>')
+        data=page.encode('utf-8');self.send_response(status);self.send_header('Content-Type','text/html; charset=utf-8');self.send_header('Content-Length',str(len(data)));self.send_header('X-Content-Type-Options','nosniff');self.end_headers();self.wfile.write(data)
+
+# ==================== EDITABLE RESEARCH LIBRARY ====================
+# Proposed research plans, not claims of completed experiments.
+RESEARCH = [
+    {
+        "project": "agromax",
+        "slug": "ndvi",
+        "title": "NDVI",
+        "title_tr": "NDVI",
+        "subject": "red and near-infrared reflectance",
+        "subject_tr": "kırmızı ve yakın kızılötesi yansıma",
+        "method": "Compare vegetation signals against a field-specific baseline.",
+        "method_tr": "Bitki sinyallerini tarlaya özgü bir referansla karşılaştır.",
+        "status": "Proposed study",
+        "status_tr": "Önerilen çalışma",
+        "sections": [
+            {
+                
