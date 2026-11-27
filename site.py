@@ -731,4 +731,213 @@ RESEARCH = [
                 "id": "input",
                 "title": "Inputs",
                 "title_tr": "Girdiler",
-                "description": "Document the source and units 
+                "description": "Document the source and units of water-sensitive spectral observations.",
+                "description_tr": "Kaynağını ve birimlerini belgeleyin: suya duyarlı spektral gözlemler.",
+                "check": "Compare moisture-sensitive signals with weather and field observations.",
+                "check_tr": "Neme duyarlı sinyalleri hava ve saha gözlemleriyle karşılaştır.",
+                "completed": False
+            },
+            {
+                "id": "baseline",
+                "title": "Baseline",
+                "title_tr": "Referans",
+                "description": "Establish a reproducible reference for water-sensitive spectral observations.",
+                "description_tr": "Tekrarlanabilir bir referans oluşturun: suya duyarlı spektral gözlemler.",
+                "check": "Compare moisture-sensitive signals with weather and field observations.",
+                "check_tr": "Neme duyarlı sinyalleri hava ve saha gözlemleriyle karşılaştır.",
+                "completed": False
+            },
+            {
+                "id": "method",
+                "title": "Method",
+                "title_tr": "Yöntem",
+                "description": "Define a controlled procedure for water-sensitive spectral observations.",
+                "description_tr": "Kontrollü bir yöntem tanımlayın: suya duyarlı spektral gözlemler.",
+                "check": "Compare moisture-sensitive signals with weather and field observations.",
+                "check_tr": "Neme duyarlı sinyalleri hava ve saha gözlemleriyle karşılaştır.",
+                "completed": False
+            },
+            {
+                "id": "validation",
+                "title": "Validation",
+                "title_tr": "Doğrulama",
+                "description": "Use independent checks for water-sensitive spectral observations.",
+                "description_tr": "Bağımsız kontroller kullanın: suya duyarlı spektral gözlemler.",
+                "check": "Compare moisture-sensitive signals with weather and field observations.",
+                "check_tr": "Neme duyarlı sinyalleri hava ve saha gözlemleriyle karşılaştır.",
+                "completed": False
+            },
+            {
+                "id": "limitations",
+                "title": "Limitations",
+                "title_tr": "Sınırlamalar",
+                "description": "Record assumptions affecting water-sensitive spectral observations.",
+                "description_tr": "Etkileyen varsayımları kaydedin: suya duyarlı spektral gözlemler.",
+                "check": "Compare moisture-sensitive signals with weather and field observations.",
+                "check_tr": "Neme duyarlı sinyalleri hava ve saha gözlemleriyle karşılaştır.",
+                "completed": False
+            },
+            {
+                "id": "evidence",
+                "title": "Evidence",
+                "title_tr": "Kanıt",
+                "description": "Retain original observations for water-sensitive spectral observations.",
+                "description_tr": "Özgün gözlemleri saklayın: suya duyarlı spektral gözlemler.",
+                "check": "Compare moisture-sensitive signals with weather and field observations.",
+                "check_tr": "Neme duyarlı sinyalleri hava ve saha gözlemleriyle karşılaştır.",
+                "completed": False
+            },
+            {
+                "id": "next",
+                "title": "Next experiment",
+                "title_tr": "Sonraki deney",
+                "description": "Change one variable at a time when studying water-sensitive spectral observations.",
+                "description_tr": "İncelerken bir seferde tek değişkeni değiştirin: suya duyarlı spektral gözlemler.",
+                "check": "Compare moisture-sensitive signals with weather and field observations.",
+                "check_tr": "Neme duyarlı sinyalleri hava ve saha gözlemleriyle karşılaştır.",
+                "completed": False
+            }
+        ]
+    },
+    {
+        "project": "agromax",
+        "slug": "clouds",
+        "title": "Cloud masking",
+        "title_tr": "Bulut maskeleme",
+        "subject": "cloud and shadow contamination",
+        "subject_tr": "bulut ve gölge etkisi",
+        "method": "Exclude invalid pixels before computing field statistics.",
+        "method_tr": "Tarla istatistiklerini hesaplamadan geçersiz pikselleri çıkar.",
+        "status": "Proposed study",
+        "status_tr": "Önerilen çalışma",
+        "sections": [
+            {
+                "id": "question",
+                "title": "Research question",
+                "title_tr": "Araştırma sorusu",
+                "description": "What can be learned from cloud and shadow contamination.",
+                "description_tr": "Şu konudan ne öğrenilebilir: bulut ve gölge etkisi.",
+                "check": "Exclude invalid pixels before computing field statistics.",
+                "check_tr": "Tarla istatistiklerini hesaplamadan geçersiz pikselleri çıkar.",
+                "completed": False
+            },
+            {
+                "id": "input",
+                "title": "Inputs",
+                "title_tr": "Girdiler",
+                "description": "Document the source and units of cloud and shadow contamination.",
+                "description_tr": "Kaynağını ve birimlerini belgeleyin: bulut ve gölge etkisi.",
+                "check": "Exclude invalid pixels before computing field statistics.",
+                "check_tr": "Tarla istatistiklerini hesaplamadan geçersiz pikselleri çıkar.",
+                "completed": False
+            },
+            {
+                "id": "baseline",
+                "title": "Baseline",
+                "title_tr": "Referans",
+                "description": "Establish a reproducible reference for cloud and shadow contamination.",
+                "description_tr": "Tekrarlanabilir bir referans oluşturun: bulut ve gölge etkisi.",
+                "check": "Exclude invalid pixels before computing field statistics.",
+                "check_tr": "Tarla istatistiklerini hesaplamadan geçersiz pikselleri çıkar.",
+                "completed": False
+            },
+            {
+                "id": "method",
+                "title": "Method",
+                "title_tr": "Yöntem",
+                "description": "Define a controlled procedure for cloud and shadow contamination.",
+                "description_tr": "Kontrollü bir yöntem tanımlayın: bulut ve gölge etkisi.",
+                "check": "Exclude invalid pixels before computing field statistics.",
+                "check_tr": "Tarla istatistiklerini hesaplamadan geçersiz pikselleri çıkar.",
+                "completed": False
+            },
+            {
+                "id": "validation",
+                "title": "Validation",
+                "title_tr": "Doğrulama",
+                "description": "Use independent checks for cloud and shadow contamination.",
+                "description_tr": "Bağımsız kontroller kullanın: bulut ve gölge etkisi.",
+                "check": "Exclude invalid pixels before computing field statistics.",
+                "check_tr": "Tarla istatistiklerini hesaplamadan geçersiz pikselleri çıkar.",
+                "completed": False
+            },
+            {
+                "id": "limitations",
+                "title": "Limitations",
+                "title_tr": "Sınırlamalar",
+                "description": "Record assumptions affecting cloud and shadow contamination.",
+                "description_tr": "Etkileyen varsayımları kaydedin: bulut ve gölge etkisi.",
+                "check": "Exclude invalid pixels before computing field statistics.",
+                "check_tr": "Tarla istatistiklerini hesaplamadan geçersiz pikselleri çıkar.",
+                "completed": False
+            },
+            {
+                "id": "evidence",
+                "title": "Evidence",
+                "title_tr": "Kanıt",
+                "description": "Retain original observations for cloud and shadow contamination.",
+                "description_tr": "Özgün gözlemleri saklayın: bulut ve gölge etkisi.",
+                "check": "Exclude invalid pixels before computing field statistics.",
+                "check_tr": "Tarla istatistiklerini hesaplamadan geçersiz pikselleri çıkar.",
+                "completed": False
+            },
+            {
+                "id": "next",
+                "title": "Next experiment",
+                "title_tr": "Sonraki deney",
+                "description": "Change one variable at a time when studying cloud and shadow contamination.",
+                "description_tr": "İncelerken bir seferde tek değişkeni değiştirin: bulut ve gölge etkisi.",
+                "check": "Exclude invalid pixels before computing field statistics.",
+                "check_tr": "Tarla istatistiklerini hesaplamadan geçersiz pikselleri çıkar.",
+                "completed": False
+            }
+        ]
+    },
+    {
+        "project": "agromax",
+        "slug": "timeseries",
+        "title": "Time series",
+        "title_tr": "Zaman serisi",
+        "subject": "repeated field observations",
+        "subject_tr": "tekrarlanan tarla gözlemleri",
+        "method": "Compare observations at consistent growth stages.",
+        "method_tr": "Gözlemleri benzer büyüme evrelerinde karşılaştır.",
+        "status": "Proposed study",
+        "status_tr": "Önerilen çalışma",
+        "sections": [
+            {
+                "id": "question",
+                "title": "Research question",
+                "title_tr": "Araştırma sorusu",
+                "description": "What can be learned from repeated field observations.",
+                "description_tr": "Şu konudan ne öğrenilebilir: tekrarlanan tarla gözlemleri.",
+                "check": "Compare observations at consistent growth stages.",
+                "check_tr": "Gözlemleri benzer büyüme evrelerinde karşılaştır.",
+                "completed": False
+            },
+            {
+                "id": "input",
+                "title": "Inputs",
+                "title_tr": "Girdiler",
+                "description": "Document the source and units of repeated field observations.",
+                "description_tr": "Kaynağını ve birimlerini belgeleyin: tekrarlanan tarla gözlemleri.",
+                "check": "Compare observations at consistent growth stages.",
+                "check_tr": "Gözlemleri benzer büyüme evrelerinde karşılaştır.",
+                "completed": False
+            },
+            {
+                "id": "baseline",
+                "title": "Baseline",
+                "title_tr": "Referans",
+                "description": "Establish a reproducible reference for repeated field observations.",
+                "description_tr": "Tekrarlanabilir bir referans oluşturun: tekrarlanan tarla gözlemleri.",
+                "check": "Compare observations at consistent growth stages.",
+                "check_tr": "Gözlemleri benzer büyüme evrelerinde karşılaştır.",
+                "completed": False
+            },
+            {
+                "id": "method",
+                "title": "Method",
+                "title_tr": "Yöntem",
+                "description": "Define a controlled procedure for repeated field observations.",
+                "description_tr": "Kontrollü bir yöntem 
