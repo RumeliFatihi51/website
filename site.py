@@ -530,4 +530,205 @@ RESEARCH = [
         "status_tr": "Önerilen çalışma",
         "sections": [
             {
-                
+                "id": "question",
+                "title": "Research question",
+                "title_tr": "Araştırma sorusu",
+                "description": "What can be learned from red and near-infrared reflectance.",
+                "description_tr": "Şu konudan ne öğrenilebilir: kırmızı ve yakın kızılötesi yansıma.",
+                "check": "Compare vegetation signals against a field-specific baseline.",
+                "check_tr": "Bitki sinyallerini tarlaya özgü bir referansla karşılaştır.",
+                "completed": False
+            },
+            {
+                "id": "input",
+                "title": "Inputs",
+                "title_tr": "Girdiler",
+                "description": "Document the source and units of red and near-infrared reflectance.",
+                "description_tr": "Kaynağını ve birimlerini belgeleyin: kırmızı ve yakın kızılötesi yansıma.",
+                "check": "Compare vegetation signals against a field-specific baseline.",
+                "check_tr": "Bitki sinyallerini tarlaya özgü bir referansla karşılaştır.",
+                "completed": False
+            },
+            {
+                "id": "baseline",
+                "title": "Baseline",
+                "title_tr": "Referans",
+                "description": "Establish a reproducible reference for red and near-infrared reflectance.",
+                "description_tr": "Tekrarlanabilir bir referans oluşturun: kırmızı ve yakın kızılötesi yansıma.",
+                "check": "Compare vegetation signals against a field-specific baseline.",
+                "check_tr": "Bitki sinyallerini tarlaya özgü bir referansla karşılaştır.",
+                "completed": False
+            },
+            {
+                "id": "method",
+                "title": "Method",
+                "title_tr": "Yöntem",
+                "description": "Define a controlled procedure for red and near-infrared reflectance.",
+                "description_tr": "Kontrollü bir yöntem tanımlayın: kırmızı ve yakın kızılötesi yansıma.",
+                "check": "Compare vegetation signals against a field-specific baseline.",
+                "check_tr": "Bitki sinyallerini tarlaya özgü bir referansla karşılaştır.",
+                "completed": False
+            },
+            {
+                "id": "validation",
+                "title": "Validation",
+                "title_tr": "Doğrulama",
+                "description": "Use independent checks for red and near-infrared reflectance.",
+                "description_tr": "Bağımsız kontroller kullanın: kırmızı ve yakın kızılötesi yansıma.",
+                "check": "Compare vegetation signals against a field-specific baseline.",
+                "check_tr": "Bitki sinyallerini tarlaya özgü bir referansla karşılaştır.",
+                "completed": False
+            },
+            {
+                "id": "limitations",
+                "title": "Limitations",
+                "title_tr": "Sınırlamalar",
+                "description": "Record assumptions affecting red and near-infrared reflectance.",
+                "description_tr": "Etkileyen varsayımları kaydedin: kırmızı ve yakın kızılötesi yansıma.",
+                "check": "Compare vegetation signals against a field-specific baseline.",
+                "check_tr": "Bitki sinyallerini tarlaya özgü bir referansla karşılaştır.",
+                "completed": False
+            },
+            {
+                "id": "evidence",
+                "title": "Evidence",
+                "title_tr": "Kanıt",
+                "description": "Retain original observations for red and near-infrared reflectance.",
+                "description_tr": "Özgün gözlemleri saklayın: kırmızı ve yakın kızılötesi yansıma.",
+                "check": "Compare vegetation signals against a field-specific baseline.",
+                "check_tr": "Bitki sinyallerini tarlaya özgü bir referansla karşılaştır.",
+                "completed": False
+            },
+            {
+                "id": "next",
+                "title": "Next experiment",
+                "title_tr": "Sonraki deney",
+                "description": "Change one variable at a time when studying red and near-infrared reflectance.",
+                "description_tr": "İncelerken bir seferde tek değişkeni değiştirin: kırmızı ve yakın kızılötesi yansıma.",
+                "check": "Compare vegetation signals against a field-specific baseline.",
+                "check_tr": "Bitki sinyallerini tarlaya özgü bir referansla karşılaştır.",
+                "completed": False
+            }
+        ]
+    },
+    {
+        "project": "agromax",
+        "slug": "ndre",
+        "title": "Red-edge index",
+        "title_tr": "Kırmızı kenar indeksi",
+        "subject": "red-edge reflectance",
+        "subject_tr": "kırmızı kenar yansıması",
+        "method": "Explore canopy variation without assuming a single universal threshold.",
+        "method_tr": "Tek bir evrensel eşik varsaymadan bitki örtüsü değişimini incele.",
+        "status": "Proposed study",
+        "status_tr": "Önerilen çalışma",
+        "sections": [
+            {
+                "id": "question",
+                "title": "Research question",
+                "title_tr": "Araştırma sorusu",
+                "description": "What can be learned from red-edge reflectance.",
+                "description_tr": "Şu konudan ne öğrenilebilir: kırmızı kenar yansıması.",
+                "check": "Explore canopy variation without assuming a single universal threshold.",
+                "check_tr": "Tek bir evrensel eşik varsaymadan bitki örtüsü değişimini incele.",
+                "completed": False
+            },
+            {
+                "id": "input",
+                "title": "Inputs",
+                "title_tr": "Girdiler",
+                "description": "Document the source and units of red-edge reflectance.",
+                "description_tr": "Kaynağını ve birimlerini belgeleyin: kırmızı kenar yansıması.",
+                "check": "Explore canopy variation without assuming a single universal threshold.",
+                "check_tr": "Tek bir evrensel eşik varsaymadan bitki örtüsü değişimini incele.",
+                "completed": False
+            },
+            {
+                "id": "baseline",
+                "title": "Baseline",
+                "title_tr": "Referans",
+                "description": "Establish a reproducible reference for red-edge reflectance.",
+                "description_tr": "Tekrarlanabilir bir referans oluşturun: kırmızı kenar yansıması.",
+                "check": "Explore canopy variation without assuming a single universal threshold.",
+                "check_tr": "Tek bir evrensel eşik varsaymadan bitki örtüsü değişimini incele.",
+                "completed": False
+            },
+            {
+                "id": "method",
+                "title": "Method",
+                "title_tr": "Yöntem",
+                "description": "Define a controlled procedure for red-edge reflectance.",
+                "description_tr": "Kontrollü bir yöntem tanımlayın: kırmızı kenar yansıması.",
+                "check": "Explore canopy variation without assuming a single universal threshold.",
+                "check_tr": "Tek bir evrensel eşik varsaymadan bitki örtüsü değişimini incele.",
+                "completed": False
+            },
+            {
+                "id": "validation",
+                "title": "Validation",
+                "title_tr": "Doğrulama",
+                "description": "Use independent checks for red-edge reflectance.",
+                "description_tr": "Bağımsız kontroller kullanın: kırmızı kenar yansıması.",
+                "check": "Explore canopy variation without assuming a single universal threshold.",
+                "check_tr": "Tek bir evrensel eşik varsaymadan bitki örtüsü değişimini incele.",
+                "completed": False
+            },
+            {
+                "id": "limitations",
+                "title": "Limitations",
+                "title_tr": "Sınırlamalar",
+                "description": "Record assumptions affecting red-edge reflectance.",
+                "description_tr": "Etkileyen varsayımları kaydedin: kırmızı kenar yansıması.",
+                "check": "Explore canopy variation without assuming a single universal threshold.",
+                "check_tr": "Tek bir evrensel eşik varsaymadan bitki örtüsü değişimini incele.",
+                "completed": False
+            },
+            {
+                "id": "evidence",
+                "title": "Evidence",
+                "title_tr": "Kanıt",
+                "description": "Retain original observations for red-edge reflectance.",
+                "description_tr": "Özgün gözlemleri saklayın: kırmızı kenar yansıması.",
+                "check": "Explore canopy variation without assuming a single universal threshold.",
+                "check_tr": "Tek bir evrensel eşik varsaymadan bitki örtüsü değişimini incele.",
+                "completed": False
+            },
+            {
+                "id": "next",
+                "title": "Next experiment",
+                "title_tr": "Sonraki deney",
+                "description": "Change one variable at a time when studying red-edge reflectance.",
+                "description_tr": "İncelerken bir seferde tek değişkeni değiştirin: kırmızı kenar yansıması.",
+                "check": "Explore canopy variation without assuming a single universal threshold.",
+                "check_tr": "Tek bir evrensel eşik varsaymadan bitki örtüsü değişimini incele.",
+                "completed": False
+            }
+        ]
+    },
+    {
+        "project": "agromax",
+        "slug": "water",
+        "title": "Water monitoring",
+        "title_tr": "Su takibi",
+        "subject": "water-sensitive spectral observations",
+        "subject_tr": "suya duyarlı spektral gözlemler",
+        "method": "Compare moisture-sensitive signals with weather and field observations.",
+        "method_tr": "Neme duyarlı sinyalleri hava ve saha gözlemleriyle karşılaştır.",
+        "status": "Proposed study",
+        "status_tr": "Önerilen çalışma",
+        "sections": [
+            {
+                "id": "question",
+                "title": "Research question",
+                "title_tr": "Araştırma sorusu",
+                "description": "What can be learned from water-sensitive spectral observations.",
+                "description_tr": "Şu konudan ne öğrenilebilir: suya duyarlı spektral gözlemler.",
+                "check": "Compare moisture-sensitive signals with weather and field observations.",
+                "check_tr": "Neme duyarlı sinyalleri hava ve saha gözlemleriyle karşılaştır.",
+                "completed": False
+            },
+            {
+                "id": "input",
+                "title": "Inputs",
+                "title_tr": "Girdiler",
+                "description": "Document the source and units 
