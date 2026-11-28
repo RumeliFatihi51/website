@@ -1346,4 +1346,235 @@ RESEARCH = [
                 "title": "Evidence",
                 "title_tr": "Kanıt",
                 "description": "Retain original observations for displaced fluid volume.",
-                "description_tr": "Özgün gözlemleri saklayın: 
+                "description_tr": "Özgün gözlemleri saklayın: yer değiştiren sıvı hacmi.",
+                "check": "Compare estimated buoyancy and total mass before a controlled test.",
+                "check_tr": "Kontrollü testten önce tahmini kaldırma kuvveti ve toplam kütleyi karşılaştır.",
+                "completed": False
+            },
+            {
+                "id": "next",
+                "title": "Next experiment",
+                "title_tr": "Sonraki deney",
+                "description": "Change one variable at a time when studying displaced fluid volume.",
+                "description_tr": "İncelerken bir seferde tek değişkeni değiştirin: yer değiştiren sıvı hacmi.",
+                "check": "Compare estimated buoyancy and total mass before a controlled test.",
+                "check_tr": "Kontrollü testten önce tahmini kaldırma kuvveti ve toplam kütleyi karşılaştır.",
+                "completed": False
+            }
+        ]
+    },
+    {
+        "project": "yakamoz",
+        "slug": "trim",
+        "title": "Trim and balance",
+        "title_tr": "Trim ve denge",
+        "subject": "mass distribution",
+        "subject_tr": "kütle dağılımı",
+        "method": "Inspect center-of-mass and buoyancy alignment.",
+        "method_tr": "Kütle ve kaldırma merkezlerinin hizasını incele.",
+        "status": "Proposed study",
+        "status_tr": "Önerilen çalışma",
+        "sections": [
+            {
+                "id": "question",
+                "title": "Research question",
+                "title_tr": "Araştırma sorusu",
+                "description": "What can be learned from mass distribution.",
+                "description_tr": "Şu konudan ne öğrenilebilir: kütle dağılımı.",
+                "check": "Inspect center-of-mass and buoyancy alignment.",
+                "check_tr": "Kütle ve kaldırma merkezlerinin hizasını incele.",
+                "completed": False
+            },
+            {
+                "id": "input",
+                "title": "Inputs",
+                "title_tr": "Girdiler",
+                "description": "Document the source and units of mass distribution.",
+                "description_tr": "Kaynağını ve birimlerini belgeleyin: kütle dağılımı.",
+                "check": "Inspect center-of-mass and buoyancy alignment.",
+                "check_tr": "Kütle ve kaldırma merkezlerinin hizasını incele.",
+                "completed": False
+            },
+            {
+                "id": "baseline",
+                "title": "Baseline",
+                "title_tr": "Referans",
+                "description": "Establish a reproducible reference for mass distribution.",
+                "description_tr": "Tekrarlanabilir bir referans oluşturun: kütle dağılımı.",
+                "check": "Inspect center-of-mass and buoyancy alignment.",
+                "check_tr": "Kütle ve kaldırma merkezlerinin hizasını incele.",
+                "completed": False
+            },
+            {
+                "id": "method",
+                "title": "Method",
+                "title_tr": "Yöntem",
+                "description": "Define a controlled procedure for mass distribution.",
+                "description_tr": "Kontrollü bir yöntem tanımlayın: kütle dağılımı.",
+                "check": "Inspect center-of-mass and buoyancy alignment.",
+                "check_tr": "Kütle ve kaldırma merkezlerinin hizasını incele.",
+                "completed": False
+            },
+            {
+                "id": "validation",
+                "title": "Validation",
+                "title_tr": "Doğrulama",
+                "description": "Use independent checks for mass distribution.",
+                "description_tr": "Bağımsız kontroller kullanın: kütle dağılımı.",
+                "check": "Inspect center-of-mass and buoyancy alignment.",
+                "check_tr": "Kütle ve kaldırma merkezlerinin hizasını incele.",
+                "completed": False
+            },
+            {
+                "id": "limitations",
+                "title": "Limitations",
+                "title_tr": "Sınırlamalar",
+                "description": "Record assumptions affecting mass distribution.",
+                "description_tr": "Etkileyen varsayımları kaydedin: kütle dağılımı.",
+                "check": "Inspect center-of-mass and buoyancy alignment.",
+                "check_tr": "Kütle ve kaldırma merkezlerinin hizasını incele.",
+                "completed": False
+            },
+            {
+                "id": "evidence",
+                "title": "Evidence",
+                "title_tr": "Kanıt",
+                "description": "Retain original observations for mass distribution.",
+                "description_tr": "Özgün gözlemleri saklayın: kütle dağılımı.",
+                "check": "Inspect center-of-mass and buoyancy alignment.",
+                "check_tr": "Kütle ve kaldırma merkezlerinin hizasını incele.",
+                "completed": False
+            },
+            {
+                "id": "next",
+                "title": "Next experiment",
+                "title_tr": "Sonraki deney",
+                "description": "Change one variable at a time when studying mass distribution.",
+                "description_tr": "İncelerken bir seferde tek değişkeni değiştirin: kütle dağılımı.",
+                "check": "Inspect center-of-mass and buoyancy alignment.",
+                "check_tr": "Kütle ve kaldırma merkezlerinin hizasını incele.",
+                "completed": False
+            }
+        ]
+    },
+    {
+        "project": "yakamoz",
+        "slug": "sealing",
+        "title": "Enclosure integrity",
+        "title_tr": "Muhafaza bütünlüğü",
+        "subject": "seal condition",
+        "subject_tr": "conta durumu",
+        "method": "Inspect enclosure interfaces before controlled immersion.",
+        "method_tr": "Kontrollü suya daldırmadan önce muhafaza bağlantılarını incele.",
+        "status": "Proposed study",
+        "status_tr": "Önerilen çalışma",
+        "sections": [
+            {
+                "id": "question",
+                "title": "Research question",
+                "title_tr": "Araştırma sorusu",
+                "description": "What can be learned from seal condition.",
+                "description_tr": "Şu konudan ne öğrenilebilir: conta durumu.",
+                "check": "Inspect enclosure interfaces before controlled immersion.",
+                "check_tr": "Kontrollü suya daldırmadan önce muhafaza bağlantılarını incele.",
+                "completed": False
+            },
+            {
+                "id": "input",
+                "title": "Inputs",
+                "title_tr": "Girdiler",
+                "description": "Document the source and units of seal condition.",
+                "description_tr": "Kaynağını ve birimlerini belgeleyin: conta durumu.",
+                "check": "Inspect enclosure interfaces before controlled immersion.",
+                "check_tr": "Kontrollü suya daldırmadan önce muhafaza bağlantılarını incele.",
+                "completed": False
+            },
+            {
+                "id": "baseline",
+                "title": "Baseline",
+                "title_tr": "Referans",
+                "description": "Establish a reproducible reference for seal condition.",
+                "description_tr": "Tekrarlanabilir bir referans oluşturun: conta durumu.",
+                "check": "Inspect enclosure interfaces before controlled immersion.",
+                "check_tr": "Kontrollü suya daldırmadan önce muhafaza bağlantılarını incele.",
+                "completed": False
+            },
+            {
+                "id": "method",
+                "title": "Method",
+                "title_tr": "Yöntem",
+                "description": "Define a controlled procedure for seal condition.",
+                "description_tr": "Kontrollü bir yöntem tanımlayın: conta durumu.",
+                "check": "Inspect enclosure interfaces before controlled immersion.",
+                "check_tr": "Kontrollü suya daldırmadan önce muhafaza bağlantılarını incele.",
+                "completed": False
+            },
+            {
+                "id": "validation",
+                "title": "Validation",
+                "title_tr": "Doğrulama",
+                "description": "Use independent checks for seal condition.",
+                "description_tr": "Bağımsız kontroller kullanın: conta durumu.",
+                "check": "Inspect enclosure interfaces before controlled immersion.",
+                "check_tr": "Kontrollü suya daldırmadan önce muhafaza bağlantılarını incele.",
+                "completed": False
+            },
+            {
+                "id": "limitations",
+                "title": "Limitations",
+                "title_tr": "Sınırlamalar",
+                "description": "Record assumptions affecting seal condition.",
+                "description_tr": "Etkileyen varsayımları kaydedin: conta durumu.",
+                "check": "Inspect enclosure interfaces before controlled immersion.",
+                "check_tr": "Kontrollü suya daldırmadan önce muhafaza bağlantılarını incele.",
+                "completed": False
+            },
+            {
+                "id": "evidence",
+                "title": "Evidence",
+                "title_tr": "Kanıt",
+                "description": "Retain original observations for seal condition.",
+                "description_tr": "Özgün gözlemleri saklayın: conta durumu.",
+                "check": "Inspect enclosure interfaces before controlled immersion.",
+                "check_tr": "Kontrollü suya daldırmadan önce muhafaza bağlantılarını incele.",
+                "completed": False
+            },
+            {
+                "id": "next",
+                "title": "Next experiment",
+                "title_tr": "Sonraki deney",
+                "description": "Change one variable at a time when studying seal condition.",
+                "description_tr": "İncelerken bir seferde tek değişkeni değiştirin: conta durumu.",
+                "check": "Inspect enclosure interfaces before controlled immersion.",
+                "check_tr": "Kontrollü suya daldırmadan önce muhafaza bağlantılarını incele.",
+                "completed": False
+            }
+        ]
+    },
+    {
+        "project": "yakamoz",
+        "slug": "control",
+        "title": "Feedback control",
+        "title_tr": "Geri besleme kontrolü",
+        "subject": "measured response",
+        "subject_tr": "ölçülen tepki",
+        "method": "Compare commanded and observed response in simulation.",
+        "method_tr": "Komut ve gözlenen tepkiyi simülasyonda karşılaştır.",
+        "status": "Proposed study",
+        "status_tr": "Önerilen çalışma",
+        "sections": [
+            {
+                "id": "question",
+                "title": "Research question",
+                "title_tr": "Araştırma sorusu",
+                "description": "What can be learned from measured response.",
+                "description_tr": "Şu konudan ne öğrenilebilir: ölçülen tepki.",
+                "check": "Compare commanded and observed response in simulation.",
+                "check_tr": "Komut ve gözlenen tepkiyi simülasyonda karşılaştır.",
+                "completed": False
+            },
+            {
+                "id": "input",
+                "title": "Inputs",
+                "title_tr": "Girdiler",
+                "description": "Document the source and 
