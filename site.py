@@ -2453,4 +2453,212 @@ RESEARCH = [
                 "id": "validation",
                 "title": "Validation",
                 "title_tr": "Doğrulama",
-                "description": "Use 
+                "description": "Use independent checks for relative position and velocity.",
+                "description_tr": "Bağımsız kontroller kullanın: göreli konum ve hız.",
+                "check": "Compare numerical trajectories with a simple analytical model.",
+                "check_tr": "Sayısal yörüngeleri basit bir analitik modelle karşılaştır.",
+                "completed": False
+            },
+            {
+                "id": "limitations",
+                "title": "Limitations",
+                "title_tr": "Sınırlamalar",
+                "description": "Record assumptions affecting relative position and velocity.",
+                "description_tr": "Etkileyen varsayımları kaydedin: göreli konum ve hız.",
+                "check": "Compare numerical trajectories with a simple analytical model.",
+                "check_tr": "Sayısal yörüngeleri basit bir analitik modelle karşılaştır.",
+                "completed": False
+            },
+            {
+                "id": "evidence",
+                "title": "Evidence",
+                "title_tr": "Kanıt",
+                "description": "Retain original observations for relative position and velocity.",
+                "description_tr": "Özgün gözlemleri saklayın: göreli konum ve hız.",
+                "check": "Compare numerical trajectories with a simple analytical model.",
+                "check_tr": "Sayısal yörüngeleri basit bir analitik modelle karşılaştır.",
+                "completed": False
+            },
+            {
+                "id": "next",
+                "title": "Next experiment",
+                "title_tr": "Sonraki deney",
+                "description": "Change one variable at a time when studying relative position and velocity.",
+                "description_tr": "İncelerken bir seferde tek değişkeni değiştirin: göreli konum ve hız.",
+                "check": "Compare numerical trajectories with a simple analytical model.",
+                "check_tr": "Sayısal yörüngeleri basit bir analitik modelle karşılaştır.",
+                "completed": False
+            }
+        ]
+    },
+    {
+        "project": "binarylab",
+        "slug": "barycenter",
+        "title": "Barycenter",
+        "title_tr": "Kütle merkezi",
+        "subject": "relative stellar masses",
+        "subject_tr": "göreli yıldız kütleleri",
+        "method": "Check that mass-weighted positions balance around the barycenter.",
+        "method_tr": "Kütle ağırlıklı konumların kütle merkezi çevresinde dengelendiğini kontrol et.",
+        "status": "Proposed study",
+        "status_tr": "Önerilen çalışma",
+        "sections": [
+            {
+                "id": "question",
+                "title": "Research question",
+                "title_tr": "Araştırma sorusu",
+                "description": "What can be learned from relative stellar masses.",
+                "description_tr": "Şu konudan ne öğrenilebilir: göreli yıldız kütleleri.",
+                "check": "Check that mass-weighted positions balance around the barycenter.",
+                "check_tr": "Kütle ağırlıklı konumların kütle merkezi çevresinde dengelendiğini kontrol et.",
+                "completed": False
+            },
+            {
+                "id": "input",
+                "title": "Inputs",
+                "title_tr": "Girdiler",
+                "description": "Document the source and units of relative stellar masses.",
+                "description_tr": "Kaynağını ve birimlerini belgeleyin: göreli yıldız kütleleri.",
+                "check": "Check that mass-weighted positions balance around the barycenter.",
+                "check_tr": "Kütle ağırlıklı konumların kütle merkezi çevresinde dengelendiğini kontrol et.",
+                "completed": False
+            },
+            {
+                "id": "baseline",
+                "title": "Baseline",
+                "title_tr": "Referans",
+                "description": "Establish a reproducible reference for relative stellar masses.",
+                "description_tr": "Tekrarlanabilir bir referans oluşturun: göreli yıldız kütleleri.",
+                "check": "Check that mass-weighted positions balance around the barycenter.",
+                "check_tr": "Kütle ağırlıklı konumların kütle merkezi çevresinde dengelendiğini kontrol et.",
+                "completed": False
+            },
+            {
+                "id": "method",
+                "title": "Method",
+                "title_tr": "Yöntem",
+                "description": "Define a controlled procedure for relative stellar masses.",
+                "description_tr": "Kontrollü bir yöntem tanımlayın: göreli yıldız kütleleri.",
+                "check": "Check that mass-weighted positions balance around the barycenter.",
+                "check_tr": "Kütle ağırlıklı konumların kütle merkezi çevresinde dengelendiğini kontrol et.",
+                "completed": False
+            },
+            {
+                "id": "validation",
+                "title": "Validation",
+                "title_tr": "Doğrulama",
+                "description": "Use independent checks for relative stellar masses.",
+                "description_tr": "Bağımsız kontroller kullanın: göreli yıldız kütleleri.",
+                "check": "Check that mass-weighted positions balance around the barycenter.",
+                "check_tr": "Kütle ağırlıklı konumların kütle merkezi çevresinde dengelendiğini kontrol et.",
+                "completed": False
+            },
+            {
+                "id": "limitations",
+                "title": "Limitations",
+                "title_tr": "Sınırlamalar",
+                "description": "Record assumptions affecting relative stellar masses.",
+                "description_tr": "Etkileyen varsayımları kaydedin: göreli yıldız kütleleri.",
+                "check": "Check that mass-weighted positions balance around the barycenter.",
+                "check_tr": "Kütle ağırlıklı konumların kütle merkezi çevresinde dengelendiğini kontrol et.",
+                "completed": False
+            },
+            {
+                "id": "evidence",
+                "title": "Evidence",
+                "title_tr": "Kanıt",
+                "description": "Retain original observations for relative stellar masses.",
+                "description_tr": "Özgün gözlemleri saklayın: göreli yıldız kütleleri.",
+                "check": "Check that mass-weighted positions balance around the barycenter.",
+                "check_tr": "Kütle ağırlıklı konumların kütle merkezi çevresinde dengelendiğini kontrol et.",
+                "completed": False
+            },
+            {
+                "id": "next",
+                "title": "Next experiment",
+                "title_tr": "Sonraki deney",
+                "description": "Change one variable at a time when studying relative stellar masses.",
+                "description_tr": "İncelerken bir seferde tek değişkeni değiştirin: göreli yıldız kütleleri.",
+                "check": "Check that mass-weighted positions balance around the barycenter.",
+                "check_tr": "Kütle ağırlıklı konumların kütle merkezi çevresinde dengelendiğini kontrol et.",
+                "completed": False
+            }
+        ]
+    },
+    {
+        "project": "binarylab",
+        "slug": "integration",
+        "title": "Numerical integration",
+        "title_tr": "Sayısal integrasyon",
+        "subject": "integration time step",
+        "subject_tr": "integrasyon zaman adımı",
+        "method": "Compare energy drift across different step sizes.",
+        "method_tr": "Farklı adım boylarında enerji sapmasını karşılaştır.",
+        "status": "Proposed study",
+        "status_tr": "Önerilen çalışma",
+        "sections": [
+            {
+                "id": "question",
+                "title": "Research question",
+                "title_tr": "Araştırma sorusu",
+                "description": "What can be learned from integration time step.",
+                "description_tr": "Şu konudan ne öğrenilebilir: integrasyon zaman adımı.",
+                "check": "Compare energy drift across different step sizes.",
+                "check_tr": "Farklı adım boylarında enerji sapmasını karşılaştır.",
+                "completed": False
+            },
+            {
+                "id": "input",
+                "title": "Inputs",
+                "title_tr": "Girdiler",
+                "description": "Document the source and units of integration time step.",
+                "description_tr": "Kaynağını ve birimlerini belgeleyin: integrasyon zaman adımı.",
+                "check": "Compare energy drift across different step sizes.",
+                "check_tr": "Farklı adım boylarında enerji sapmasını karşılaştır.",
+                "completed": False
+            },
+            {
+                "id": "baseline",
+                "title": "Baseline",
+                "title_tr": "Referans",
+                "description": "Establish a reproducible reference for integration time step.",
+                "description_tr": "Tekrarlanabilir bir referans oluşturun: integrasyon zaman adımı.",
+                "check": "Compare energy drift across different step sizes.",
+                "check_tr": "Farklı adım boylarında enerji sapmasını karşılaştır.",
+                "completed": False
+            },
+            {
+                "id": "method",
+                "title": "Method",
+                "title_tr": "Yöntem",
+                "description": "Define a controlled procedure for integration time step.",
+                "description_tr": "Kontrollü bir yöntem tanımlayın: integrasyon zaman adımı.",
+                "check": "Compare energy drift across different step sizes.",
+                "check_tr": "Farklı adım boylarında enerji sapmasını karşılaştır.",
+                "completed": False
+            },
+            {
+                "id": "validation",
+                "title": "Validation",
+                "title_tr": "Doğrulama",
+                "description": "Use independent checks for integration time step.",
+                "description_tr": "Bağımsız kontroller kullanın: integrasyon zaman adımı.",
+                "check": "Compare energy drift across different step sizes.",
+                "check_tr": "Farklı adım boylarında enerji sapmasını karşılaştır.",
+                "completed": False
+            },
+            {
+                "id": "limitations",
+                "title": "Limitations",
+                "title_tr": "Sınırlamalar",
+                "description": "Record assumptions affecting integration time step.",
+                "description_tr": "Etkileyen varsayımları kaydedin: integrasyon zaman adımı.",
+                "check": "Compare energy drift across different step sizes.",
+                "check_tr": "Farklı adım boylarında enerji sapmasını karşılaştır.",
+                "completed": False
+            },
+            {
+                "id": "evidence",
+                "title": "Evidence",
+                "title_tr": "Kanıt",
+                "description": "Retain original 
