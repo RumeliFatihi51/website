@@ -2233,4 +2233,224 @@ RESEARCH = [
             },
             {
                 "id": "input",
-                "title": 
+                "title": "Inputs",
+                "title_tr": "Girdiler",
+                "description": "Document the source and units of sensor coverage.",
+                "description_tr": "Kaynağını ve birimlerini belgeleyin: sensör kapsaması.",
+                "check": "Identify blind spots in a controlled environment.",
+                "check_tr": "Kontrollü ortamda kör noktaları belirle.",
+                "completed": False
+            },
+            {
+                "id": "baseline",
+                "title": "Baseline",
+                "title_tr": "Referans",
+                "description": "Establish a reproducible reference for sensor coverage.",
+                "description_tr": "Tekrarlanabilir bir referans oluşturun: sensör kapsaması.",
+                "check": "Identify blind spots in a controlled environment.",
+                "check_tr": "Kontrollü ortamda kör noktaları belirle.",
+                "completed": False
+            },
+            {
+                "id": "method",
+                "title": "Method",
+                "title_tr": "Yöntem",
+                "description": "Define a controlled procedure for sensor coverage.",
+                "description_tr": "Kontrollü bir yöntem tanımlayın: sensör kapsaması.",
+                "check": "Identify blind spots in a controlled environment.",
+                "check_tr": "Kontrollü ortamda kör noktaları belirle.",
+                "completed": False
+            },
+            {
+                "id": "validation",
+                "title": "Validation",
+                "title_tr": "Doğrulama",
+                "description": "Use independent checks for sensor coverage.",
+                "description_tr": "Bağımsız kontroller kullanın: sensör kapsaması.",
+                "check": "Identify blind spots in a controlled environment.",
+                "check_tr": "Kontrollü ortamda kör noktaları belirle.",
+                "completed": False
+            },
+            {
+                "id": "limitations",
+                "title": "Limitations",
+                "title_tr": "Sınırlamalar",
+                "description": "Record assumptions affecting sensor coverage.",
+                "description_tr": "Etkileyen varsayımları kaydedin: sensör kapsaması.",
+                "check": "Identify blind spots in a controlled environment.",
+                "check_tr": "Kontrollü ortamda kör noktaları belirle.",
+                "completed": False
+            },
+            {
+                "id": "evidence",
+                "title": "Evidence",
+                "title_tr": "Kanıt",
+                "description": "Retain original observations for sensor coverage.",
+                "description_tr": "Özgün gözlemleri saklayın: sensör kapsaması.",
+                "check": "Identify blind spots in a controlled environment.",
+                "check_tr": "Kontrollü ortamda kör noktaları belirle.",
+                "completed": False
+            },
+            {
+                "id": "next",
+                "title": "Next experiment",
+                "title_tr": "Sonraki deney",
+                "description": "Change one variable at a time when studying sensor coverage.",
+                "description_tr": "İncelerken bir seferde tek değişkeni değiştirin: sensör kapsaması.",
+                "check": "Identify blind spots in a controlled environment.",
+                "check_tr": "Kontrollü ortamda kör noktaları belirle.",
+                "completed": False
+            }
+        ]
+    },
+    {
+        "project": "roboserpentis",
+        "slug": "testing",
+        "title": "Repeatable testing",
+        "title_tr": "Tekrarlanabilir test",
+        "subject": "test conditions and outcomes",
+        "subject_tr": "test koşulları ve sonuçları",
+        "method": "Record failures alongside successful trials.",
+        "method_tr": "Başarılı denemelerle birlikte hataları da kaydet.",
+        "status": "Proposed study",
+        "status_tr": "Önerilen çalışma",
+        "sections": [
+            {
+                "id": "question",
+                "title": "Research question",
+                "title_tr": "Araştırma sorusu",
+                "description": "What can be learned from test conditions and outcomes.",
+                "description_tr": "Şu konudan ne öğrenilebilir: test koşulları ve sonuçları.",
+                "check": "Record failures alongside successful trials.",
+                "check_tr": "Başarılı denemelerle birlikte hataları da kaydet.",
+                "completed": False
+            },
+            {
+                "id": "input",
+                "title": "Inputs",
+                "title_tr": "Girdiler",
+                "description": "Document the source and units of test conditions and outcomes.",
+                "description_tr": "Kaynağını ve birimlerini belgeleyin: test koşulları ve sonuçları.",
+                "check": "Record failures alongside successful trials.",
+                "check_tr": "Başarılı denemelerle birlikte hataları da kaydet.",
+                "completed": False
+            },
+            {
+                "id": "baseline",
+                "title": "Baseline",
+                "title_tr": "Referans",
+                "description": "Establish a reproducible reference for test conditions and outcomes.",
+                "description_tr": "Tekrarlanabilir bir referans oluşturun: test koşulları ve sonuçları.",
+                "check": "Record failures alongside successful trials.",
+                "check_tr": "Başarılı denemelerle birlikte hataları da kaydet.",
+                "completed": False
+            },
+            {
+                "id": "method",
+                "title": "Method",
+                "title_tr": "Yöntem",
+                "description": "Define a controlled procedure for test conditions and outcomes.",
+                "description_tr": "Kontrollü bir yöntem tanımlayın: test koşulları ve sonuçları.",
+                "check": "Record failures alongside successful trials.",
+                "check_tr": "Başarılı denemelerle birlikte hataları da kaydet.",
+                "completed": False
+            },
+            {
+                "id": "validation",
+                "title": "Validation",
+                "title_tr": "Doğrulama",
+                "description": "Use independent checks for test conditions and outcomes.",
+                "description_tr": "Bağımsız kontroller kullanın: test koşulları ve sonuçları.",
+                "check": "Record failures alongside successful trials.",
+                "check_tr": "Başarılı denemelerle birlikte hataları da kaydet.",
+                "completed": False
+            },
+            {
+                "id": "limitations",
+                "title": "Limitations",
+                "title_tr": "Sınırlamalar",
+                "description": "Record assumptions affecting test conditions and outcomes.",
+                "description_tr": "Etkileyen varsayımları kaydedin: test koşulları ve sonuçları.",
+                "check": "Record failures alongside successful trials.",
+                "check_tr": "Başarılı denemelerle birlikte hataları da kaydet.",
+                "completed": False
+            },
+            {
+                "id": "evidence",
+                "title": "Evidence",
+                "title_tr": "Kanıt",
+                "description": "Retain original observations for test conditions and outcomes.",
+                "description_tr": "Özgün gözlemleri saklayın: test koşulları ve sonuçları.",
+                "check": "Record failures alongside successful trials.",
+                "check_tr": "Başarılı denemelerle birlikte hataları da kaydet.",
+                "completed": False
+            },
+            {
+                "id": "next",
+                "title": "Next experiment",
+                "title_tr": "Sonraki deney",
+                "description": "Change one variable at a time when studying test conditions and outcomes.",
+                "description_tr": "İncelerken bir seferde tek değişkeni değiştirin: test koşulları ve sonuçları.",
+                "check": "Record failures alongside successful trials.",
+                "check_tr": "Başarılı denemelerle birlikte hataları da kaydet.",
+                "completed": False
+            }
+        ]
+    },
+    {
+        "project": "binarylab",
+        "slug": "orbits",
+        "title": "Orbital motion",
+        "title_tr": "Yörünge hareketi",
+        "subject": "relative position and velocity",
+        "subject_tr": "göreli konum ve hız",
+        "method": "Compare numerical trajectories with a simple analytical model.",
+        "method_tr": "Sayısal yörüngeleri basit bir analitik modelle karşılaştır.",
+        "status": "Proposed study",
+        "status_tr": "Önerilen çalışma",
+        "sections": [
+            {
+                "id": "question",
+                "title": "Research question",
+                "title_tr": "Araştırma sorusu",
+                "description": "What can be learned from relative position and velocity.",
+                "description_tr": "Şu konudan ne öğrenilebilir: göreli konum ve hız.",
+                "check": "Compare numerical trajectories with a simple analytical model.",
+                "check_tr": "Sayısal yörüngeleri basit bir analitik modelle karşılaştır.",
+                "completed": False
+            },
+            {
+                "id": "input",
+                "title": "Inputs",
+                "title_tr": "Girdiler",
+                "description": "Document the source and units of relative position and velocity.",
+                "description_tr": "Kaynağını ve birimlerini belgeleyin: göreli konum ve hız.",
+                "check": "Compare numerical trajectories with a simple analytical model.",
+                "check_tr": "Sayısal yörüngeleri basit bir analitik modelle karşılaştır.",
+                "completed": False
+            },
+            {
+                "id": "baseline",
+                "title": "Baseline",
+                "title_tr": "Referans",
+                "description": "Establish a reproducible reference for relative position and velocity.",
+                "description_tr": "Tekrarlanabilir bir referans oluşturun: göreli konum ve hız.",
+                "check": "Compare numerical trajectories with a simple analytical model.",
+                "check_tr": "Sayısal yörüngeleri basit bir analitik modelle karşılaştır.",
+                "completed": False
+            },
+            {
+                "id": "method",
+                "title": "Method",
+                "title_tr": "Yöntem",
+                "description": "Define a controlled procedure for relative position and velocity.",
+                "description_tr": "Kontrollü bir yöntem tanımlayın: göreli konum ve hız.",
+                "check": "Compare numerical trajectories with a simple analytical model.",
+                "check_tr": "Sayısal yörüngeleri basit bir analitik modelle karşılaştır.",
+                "completed": False
+            },
+            {
+                "id": "validation",
+                "title": "Validation",
+                "title_tr": "Doğrulama",
+                "description": "Use 
