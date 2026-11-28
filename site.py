@@ -2661,4 +2661,235 @@ RESEARCH = [
                 "id": "evidence",
                 "title": "Evidence",
                 "title_tr": "Kanıt",
-                "description": "Retain original 
+                "description": "Retain original observations for integration time step.",
+                "description_tr": "Özgün gözlemleri saklayın: integrasyon zaman adımı.",
+                "check": "Compare energy drift across different step sizes.",
+                "check_tr": "Farklı adım boylarında enerji sapmasını karşılaştır.",
+                "completed": False
+            },
+            {
+                "id": "next",
+                "title": "Next experiment",
+                "title_tr": "Sonraki deney",
+                "description": "Change one variable at a time when studying integration time step.",
+                "description_tr": "İncelerken bir seferde tek değişkeni değiştirin: integrasyon zaman adımı.",
+                "check": "Compare energy drift across different step sizes.",
+                "check_tr": "Farklı adım boylarında enerji sapmasını karşılaştır.",
+                "completed": False
+            }
+        ]
+    },
+    {
+        "project": "binarylab",
+        "slug": "eccentricity",
+        "title": "Eccentricity",
+        "title_tr": "Dış merkezlik",
+        "subject": "orbital shape",
+        "subject_tr": "yörünge biçimi",
+        "method": "Compare circular and elliptical trajectories.",
+        "method_tr": "Dairesel ve eliptik yörüngeleri karşılaştır.",
+        "status": "Proposed study",
+        "status_tr": "Önerilen çalışma",
+        "sections": [
+            {
+                "id": "question",
+                "title": "Research question",
+                "title_tr": "Araştırma sorusu",
+                "description": "What can be learned from orbital shape.",
+                "description_tr": "Şu konudan ne öğrenilebilir: yörünge biçimi.",
+                "check": "Compare circular and elliptical trajectories.",
+                "check_tr": "Dairesel ve eliptik yörüngeleri karşılaştır.",
+                "completed": False
+            },
+            {
+                "id": "input",
+                "title": "Inputs",
+                "title_tr": "Girdiler",
+                "description": "Document the source and units of orbital shape.",
+                "description_tr": "Kaynağını ve birimlerini belgeleyin: yörünge biçimi.",
+                "check": "Compare circular and elliptical trajectories.",
+                "check_tr": "Dairesel ve eliptik yörüngeleri karşılaştır.",
+                "completed": False
+            },
+            {
+                "id": "baseline",
+                "title": "Baseline",
+                "title_tr": "Referans",
+                "description": "Establish a reproducible reference for orbital shape.",
+                "description_tr": "Tekrarlanabilir bir referans oluşturun: yörünge biçimi.",
+                "check": "Compare circular and elliptical trajectories.",
+                "check_tr": "Dairesel ve eliptik yörüngeleri karşılaştır.",
+                "completed": False
+            },
+            {
+                "id": "method",
+                "title": "Method",
+                "title_tr": "Yöntem",
+                "description": "Define a controlled procedure for orbital shape.",
+                "description_tr": "Kontrollü bir yöntem tanımlayın: yörünge biçimi.",
+                "check": "Compare circular and elliptical trajectories.",
+                "check_tr": "Dairesel ve eliptik yörüngeleri karşılaştır.",
+                "completed": False
+            },
+            {
+                "id": "validation",
+                "title": "Validation",
+                "title_tr": "Doğrulama",
+                "description": "Use independent checks for orbital shape.",
+                "description_tr": "Bağımsız kontroller kullanın: yörünge biçimi.",
+                "check": "Compare circular and elliptical trajectories.",
+                "check_tr": "Dairesel ve eliptik yörüngeleri karşılaştır.",
+                "completed": False
+            },
+            {
+                "id": "limitations",
+                "title": "Limitations",
+                "title_tr": "Sınırlamalar",
+                "description": "Record assumptions affecting orbital shape.",
+                "description_tr": "Etkileyen varsayımları kaydedin: yörünge biçimi.",
+                "check": "Compare circular and elliptical trajectories.",
+                "check_tr": "Dairesel ve eliptik yörüngeleri karşılaştır.",
+                "completed": False
+            },
+            {
+                "id": "evidence",
+                "title": "Evidence",
+                "title_tr": "Kanıt",
+                "description": "Retain original observations for orbital shape.",
+                "description_tr": "Özgün gözlemleri saklayın: yörünge biçimi.",
+                "check": "Compare circular and elliptical trajectories.",
+                "check_tr": "Dairesel ve eliptik yörüngeleri karşılaştır.",
+                "completed": False
+            },
+            {
+                "id": "next",
+                "title": "Next experiment",
+                "title_tr": "Sonraki deney",
+                "description": "Change one variable at a time when studying orbital shape.",
+                "description_tr": "İncelerken bir seferde tek değişkeni değiştirin: yörünge biçimi.",
+                "check": "Compare circular and elliptical trajectories.",
+                "check_tr": "Dairesel ve eliptik yörüngeleri karşılaştır.",
+                "completed": False
+            }
+        ]
+    },
+    {
+        "project": "binarylab",
+        "slug": "units",
+        "title": "Units and scales",
+        "title_tr": "Birimler ve ölçekler",
+        "subject": "consistent physical units",
+        "subject_tr": "tutarlı fiziksel birimler",
+        "method": "Check dimensional consistency before interpreting outputs.",
+        "method_tr": "Çıktıları yorumlamadan önce boyutsal tutarlılığı kontrol et.",
+        "status": "Proposed study",
+        "status_tr": "Önerilen çalışma",
+        "sections": [
+            {
+                "id": "question",
+                "title": "Research question",
+                "title_tr": "Araştırma sorusu",
+                "description": "What can be learned from consistent physical units.",
+                "description_tr": "Şu konudan ne öğrenilebilir: tutarlı fiziksel birimler.",
+                "check": "Check dimensional consistency before interpreting outputs.",
+                "check_tr": "Çıktıları yorumlamadan önce boyutsal tutarlılığı kontrol et.",
+                "completed": False
+            },
+            {
+                "id": "input",
+                "title": "Inputs",
+                "title_tr": "Girdiler",
+                "description": "Document the source and units of consistent physical units.",
+                "description_tr": "Kaynağını ve birimlerini belgeleyin: tutarlı fiziksel birimler.",
+                "check": "Check dimensional consistency before interpreting outputs.",
+                "check_tr": "Çıktıları yorumlamadan önce boyutsal tutarlılığı kontrol et.",
+                "completed": False
+            },
+            {
+                "id": "baseline",
+                "title": "Baseline",
+                "title_tr": "Referans",
+                "description": "Establish a reproducible reference for consistent physical units.",
+                "description_tr": "Tekrarlanabilir bir referans oluşturun: tutarlı fiziksel birimler.",
+                "check": "Check dimensional consistency before interpreting outputs.",
+                "check_tr": "Çıktıları yorumlamadan önce boyutsal tutarlılığı kontrol et.",
+                "completed": False
+            },
+            {
+                "id": "method",
+                "title": "Method",
+                "title_tr": "Yöntem",
+                "description": "Define a controlled procedure for consistent physical units.",
+                "description_tr": "Kontrollü bir yöntem tanımlayın: tutarlı fiziksel birimler.",
+                "check": "Check dimensional consistency before interpreting outputs.",
+                "check_tr": "Çıktıları yorumlamadan önce boyutsal tutarlılığı kontrol et.",
+                "completed": False
+            },
+            {
+                "id": "validation",
+                "title": "Validation",
+                "title_tr": "Doğrulama",
+                "description": "Use independent checks for consistent physical units.",
+                "description_tr": "Bağımsız kontroller kullanın: tutarlı fiziksel birimler.",
+                "check": "Check dimensional consistency before interpreting outputs.",
+                "check_tr": "Çıktıları yorumlamadan önce boyutsal tutarlılığı kontrol et.",
+                "completed": False
+            },
+            {
+                "id": "limitations",
+                "title": "Limitations",
+                "title_tr": "Sınırlamalar",
+                "description": "Record assumptions affecting consistent physical units.",
+                "description_tr": "Etkileyen varsayımları kaydedin: tutarlı fiziksel birimler.",
+                "check": "Check dimensional consistency before interpreting outputs.",
+                "check_tr": "Çıktıları yorumlamadan önce boyutsal tutarlılığı kontrol et.",
+                "completed": False
+            },
+            {
+                "id": "evidence",
+                "title": "Evidence",
+                "title_tr": "Kanıt",
+                "description": "Retain original observations for consistent physical units.",
+                "description_tr": "Özgün gözlemleri saklayın: tutarlı fiziksel birimler.",
+                "check": "Check dimensional consistency before interpreting outputs.",
+                "check_tr": "Çıktıları yorumlamadan önce boyutsal tutarlılığı kontrol et.",
+                "completed": False
+            },
+            {
+                "id": "next",
+                "title": "Next experiment",
+                "title_tr": "Sonraki deney",
+                "description": "Change one variable at a time when studying consistent physical units.",
+                "description_tr": "İncelerken bir seferde tek değişkeni değiştirin: tutarlı fiziksel birimler.",
+                "check": "Check dimensional consistency before interpreting outputs.",
+                "check_tr": "Çıktıları yorumlamadan önce boyutsal tutarlılığı kontrol et.",
+                "completed": False
+            }
+        ]
+    },
+    {
+        "project": "binarylab",
+        "slug": "visualization",
+        "title": "Scientific visualization",
+        "title_tr": "Bilimsel görselleştirme",
+        "subject": "coordinate and time scales",
+        "subject_tr": "koordinat ve zaman ölçekleri",
+        "method": "Label axes and disclose illustrative scaling.",
+        "method_tr": "Eksenleri etiketle ve temsili ölçeklemeyi belirt.",
+        "status": "Proposed study",
+        "status_tr": "Önerilen çalışma",
+        "sections": [
+            {
+                "id": "question",
+                "title": "Research question",
+                "title_tr": "Araştırma sorusu",
+                "description": "What can be learned from coordinate and time scales.",
+                "description_tr": "Şu konudan ne öğrenilebilir: koordinat ve zaman ölçekleri.",
+                "check": "Label axes and disclose illustrative scaling.",
+                "check_tr": "Eksenleri etiketle ve temsili ölçeklemeyi belirt.",
+                "completed": False
+            },
+            {
+                "id": "input",
+                "title": "Inputs",
+                
