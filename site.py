@@ -1577,4 +1577,225 @@ RESEARCH = [
                 "id": "input",
                 "title": "Inputs",
                 "title_tr": "Girdiler",
-                "description": "Document the source and 
+                "description": "Document the source and units of measured response.",
+                "description_tr": "Kaynağını ve birimlerini belgeleyin: ölçülen tepki.",
+                "check": "Compare commanded and observed response in simulation.",
+                "check_tr": "Komut ve gözlenen tepkiyi simülasyonda karşılaştır.",
+                "completed": False
+            },
+            {
+                "id": "baseline",
+                "title": "Baseline",
+                "title_tr": "Referans",
+                "description": "Establish a reproducible reference for measured response.",
+                "description_tr": "Tekrarlanabilir bir referans oluşturun: ölçülen tepki.",
+                "check": "Compare commanded and observed response in simulation.",
+                "check_tr": "Komut ve gözlenen tepkiyi simülasyonda karşılaştır.",
+                "completed": False
+            },
+            {
+                "id": "method",
+                "title": "Method",
+                "title_tr": "Yöntem",
+                "description": "Define a controlled procedure for measured response.",
+                "description_tr": "Kontrollü bir yöntem tanımlayın: ölçülen tepki.",
+                "check": "Compare commanded and observed response in simulation.",
+                "check_tr": "Komut ve gözlenen tepkiyi simülasyonda karşılaştır.",
+                "completed": False
+            },
+            {
+                "id": "validation",
+                "title": "Validation",
+                "title_tr": "Doğrulama",
+                "description": "Use independent checks for measured response.",
+                "description_tr": "Bağımsız kontroller kullanın: ölçülen tepki.",
+                "check": "Compare commanded and observed response in simulation.",
+                "check_tr": "Komut ve gözlenen tepkiyi simülasyonda karşılaştır.",
+                "completed": False
+            },
+            {
+                "id": "limitations",
+                "title": "Limitations",
+                "title_tr": "Sınırlamalar",
+                "description": "Record assumptions affecting measured response.",
+                "description_tr": "Etkileyen varsayımları kaydedin: ölçülen tepki.",
+                "check": "Compare commanded and observed response in simulation.",
+                "check_tr": "Komut ve gözlenen tepkiyi simülasyonda karşılaştır.",
+                "completed": False
+            },
+            {
+                "id": "evidence",
+                "title": "Evidence",
+                "title_tr": "Kanıt",
+                "description": "Retain original observations for measured response.",
+                "description_tr": "Özgün gözlemleri saklayın: ölçülen tepki.",
+                "check": "Compare commanded and observed response in simulation.",
+                "check_tr": "Komut ve gözlenen tepkiyi simülasyonda karşılaştır.",
+                "completed": False
+            },
+            {
+                "id": "next",
+                "title": "Next experiment",
+                "title_tr": "Sonraki deney",
+                "description": "Change one variable at a time when studying measured response.",
+                "description_tr": "İncelerken bir seferde tek değişkeni değiştirin: ölçülen tepki.",
+                "check": "Compare commanded and observed response in simulation.",
+                "check_tr": "Komut ve gözlenen tepkiyi simülasyonda karşılaştır.",
+                "completed": False
+            }
+        ]
+    },
+    {
+        "project": "yakamoz",
+        "slug": "tether",
+        "title": "Tether management",
+        "title_tr": "Kablo yönetimi",
+        "subject": "cable drag and routing",
+        "subject_tr": "kablo sürüklenmesi ve yönlendirme",
+        "method": "Evaluate cable routing and strain relief.",
+        "method_tr": "Kablo yönlendirmesi ve gerilim azaltmayı değerlendir.",
+        "status": "Proposed study",
+        "status_tr": "Önerilen çalışma",
+        "sections": [
+            {
+                "id": "question",
+                "title": "Research question",
+                "title_tr": "Araştırma sorusu",
+                "description": "What can be learned from cable drag and routing.",
+                "description_tr": "Şu konudan ne öğrenilebilir: kablo sürüklenmesi ve yönlendirme.",
+                "check": "Evaluate cable routing and strain relief.",
+                "check_tr": "Kablo yönlendirmesi ve gerilim azaltmayı değerlendir.",
+                "completed": False
+            },
+            {
+                "id": "input",
+                "title": "Inputs",
+                "title_tr": "Girdiler",
+                "description": "Document the source and units of cable drag and routing.",
+                "description_tr": "Kaynağını ve birimlerini belgeleyin: kablo sürüklenmesi ve yönlendirme.",
+                "check": "Evaluate cable routing and strain relief.",
+                "check_tr": "Kablo yönlendirmesi ve gerilim azaltmayı değerlendir.",
+                "completed": False
+            },
+            {
+                "id": "baseline",
+                "title": "Baseline",
+                "title_tr": "Referans",
+                "description": "Establish a reproducible reference for cable drag and routing.",
+                "description_tr": "Tekrarlanabilir bir referans oluşturun: kablo sürüklenmesi ve yönlendirme.",
+                "check": "Evaluate cable routing and strain relief.",
+                "check_tr": "Kablo yönlendirmesi ve gerilim azaltmayı değerlendir.",
+                "completed": False
+            },
+            {
+                "id": "method",
+                "title": "Method",
+                "title_tr": "Yöntem",
+                "description": "Define a controlled procedure for cable drag and routing.",
+                "description_tr": "Kontrollü bir yöntem tanımlayın: kablo sürüklenmesi ve yönlendirme.",
+                "check": "Evaluate cable routing and strain relief.",
+                "check_tr": "Kablo yönlendirmesi ve gerilim azaltmayı değerlendir.",
+                "completed": False
+            },
+            {
+                "id": "validation",
+                "title": "Validation",
+                "title_tr": "Doğrulama",
+                "description": "Use independent checks for cable drag and routing.",
+                "description_tr": "Bağımsız kontroller kullanın: kablo sürüklenmesi ve yönlendirme.",
+                "check": "Evaluate cable routing and strain relief.",
+                "check_tr": "Kablo yönlendirmesi ve gerilim azaltmayı değerlendir.",
+                "completed": False
+            },
+            {
+                "id": "limitations",
+                "title": "Limitations",
+                "title_tr": "Sınırlamalar",
+                "description": "Record assumptions affecting cable drag and routing.",
+                "description_tr": "Etkileyen varsayımları kaydedin: kablo sürüklenmesi ve yönlendirme.",
+                "check": "Evaluate cable routing and strain relief.",
+                "check_tr": "Kablo yönlendirmesi ve gerilim azaltmayı değerlendir.",
+                "completed": False
+            },
+            {
+                "id": "evidence",
+                "title": "Evidence",
+                "title_tr": "Kanıt",
+                "description": "Retain original observations for cable drag and routing.",
+                "description_tr": "Özgün gözlemleri saklayın: kablo sürüklenmesi ve yönlendirme.",
+                "check": "Evaluate cable routing and strain relief.",
+                "check_tr": "Kablo yönlendirmesi ve gerilim azaltmayı değerlendir.",
+                "completed": False
+            },
+            {
+                "id": "next",
+                "title": "Next experiment",
+                "title_tr": "Sonraki deney",
+                "description": "Change one variable at a time when studying cable drag and routing.",
+                "description_tr": "İncelerken bir seferde tek değişkeni değiştirin: kablo sürüklenmesi ve yönlendirme.",
+                "check": "Evaluate cable routing and strain relief.",
+                "check_tr": "Kablo yönlendirmesi ve gerilim azaltmayı değerlendir.",
+                "completed": False
+            }
+        ]
+    },
+    {
+        "project": "yakamoz",
+        "slug": "camera",
+        "title": "Underwater imaging",
+        "title_tr": "Su altı görüntüleme",
+        "subject": "visibility and lighting",
+        "subject_tr": "görünürlük ve aydınlatma",
+        "method": "Compare images under repeatable lighting conditions.",
+        "method_tr": "Görüntüleri tekrarlanabilir aydınlatma koşullarında karşılaştır.",
+        "status": "Proposed study",
+        "status_tr": "Önerilen çalışma",
+        "sections": [
+            {
+                "id": "question",
+                "title": "Research question",
+                "title_tr": "Araştırma sorusu",
+                "description": "What can be learned from visibility and lighting.",
+                "description_tr": "Şu konudan ne öğrenilebilir: görünürlük ve aydınlatma.",
+                "check": "Compare images under repeatable lighting conditions.",
+                "check_tr": "Görüntüleri tekrarlanabilir aydınlatma koşullarında karşılaştır.",
+                "completed": False
+            },
+            {
+                "id": "input",
+                "title": "Inputs",
+                "title_tr": "Girdiler",
+                "description": "Document the source and units of visibility and lighting.",
+                "description_tr": "Kaynağını ve birimlerini belgeleyin: görünürlük ve aydınlatma.",
+                "check": "Compare images under repeatable lighting conditions.",
+                "check_tr": "Görüntüleri tekrarlanabilir aydınlatma koşullarında karşılaştır.",
+                "completed": False
+            },
+            {
+                "id": "baseline",
+                "title": "Baseline",
+                "title_tr": "Referans",
+                "description": "Establish a reproducible reference for visibility and lighting.",
+                "description_tr": "Tekrarlanabilir bir referans oluşturun: görünürlük ve aydınlatma.",
+                "check": "Compare images under repeatable lighting conditions.",
+                "check_tr": "Görüntüleri tekrarlanabilir aydınlatma koşullarında karşılaştır.",
+                "completed": False
+            },
+            {
+                "id": "method",
+                "title": "Method",
+                "title_tr": "Yöntem",
+                "description": "Define a controlled procedure for visibility and lighting.",
+                "description_tr": "Kontrollü bir yöntem tanımlayın: görünürlük ve aydınlatma.",
+                "check": "Compare images under repeatable lighting conditions.",
+                "check_tr": "Görüntüleri tekrarlanabilir aydınlatma koşullarında karşılaştır.",
+                "completed": False
+            },
+            {
+                "id": "validation",
+                "title": "Validation",
+                "title_tr": "Doğrulama",
+                "description": "Use independent checks for visibility and lighting.",
+                "description_tr": "Bağımsız kontroller kullanın: görünürlük ve aydınlatma.",
+                "check": "Compare images under repeatable lighting conditions.",
+                "check_tr": "Görüntüleri 
