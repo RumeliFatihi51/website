@@ -2892,4 +2892,422 @@ RESEARCH = [
             {
                 "id": "input",
                 "title": "Inputs",
-                
+                "title_tr": "Girdiler",
+                "description": "Document the source and units of coordinate and time scales.",
+                "description_tr": "Kaynağını ve birimlerini belgeleyin: koordinat ve zaman ölçekleri.",
+                "check": "Label axes and disclose illustrative scaling.",
+                "check_tr": "Eksenleri etiketle ve temsili ölçeklemeyi belirt.",
+                "completed": False
+            },
+            {
+                "id": "baseline",
+                "title": "Baseline",
+                "title_tr": "Referans",
+                "description": "Establish a reproducible reference for coordinate and time scales.",
+                "description_tr": "Tekrarlanabilir bir referans oluşturun: koordinat ve zaman ölçekleri.",
+                "check": "Label axes and disclose illustrative scaling.",
+                "check_tr": "Eksenleri etiketle ve temsili ölçeklemeyi belirt.",
+                "completed": False
+            },
+            {
+                "id": "method",
+                "title": "Method",
+                "title_tr": "Yöntem",
+                "description": "Define a controlled procedure for coordinate and time scales.",
+                "description_tr": "Kontrollü bir yöntem tanımlayın: koordinat ve zaman ölçekleri.",
+                "check": "Label axes and disclose illustrative scaling.",
+                "check_tr": "Eksenleri etiketle ve temsili ölçeklemeyi belirt.",
+                "completed": False
+            },
+            {
+                "id": "validation",
+                "title": "Validation",
+                "title_tr": "Doğrulama",
+                "description": "Use independent checks for coordinate and time scales.",
+                "description_tr": "Bağımsız kontroller kullanın: koordinat ve zaman ölçekleri.",
+                "check": "Label axes and disclose illustrative scaling.",
+                "check_tr": "Eksenleri etiketle ve temsili ölçeklemeyi belirt.",
+                "completed": False
+            },
+            {
+                "id": "limitations",
+                "title": "Limitations",
+                "title_tr": "Sınırlamalar",
+                "description": "Record assumptions affecting coordinate and time scales.",
+                "description_tr": "Etkileyen varsayımları kaydedin: koordinat ve zaman ölçekleri.",
+                "check": "Label axes and disclose illustrative scaling.",
+                "check_tr": "Eksenleri etiketle ve temsili ölçeklemeyi belirt.",
+                "completed": False
+            },
+            {
+                "id": "evidence",
+                "title": "Evidence",
+                "title_tr": "Kanıt",
+                "description": "Retain original observations for coordinate and time scales.",
+                "description_tr": "Özgün gözlemleri saklayın: koordinat ve zaman ölçekleri.",
+                "check": "Label axes and disclose illustrative scaling.",
+                "check_tr": "Eksenleri etiketle ve temsili ölçeklemeyi belirt.",
+                "completed": False
+            },
+            {
+                "id": "next",
+                "title": "Next experiment",
+                "title_tr": "Sonraki deney",
+                "description": "Change one variable at a time when studying coordinate and time scales.",
+                "description_tr": "İncelerken bir seferde tek değişkeni değiştirin: koordinat ve zaman ölçekleri.",
+                "check": "Label axes and disclose illustrative scaling.",
+                "check_tr": "Eksenleri etiketle ve temsili ölçeklemeyi belirt.",
+                "completed": False
+            }
+        ]
+    },
+    {
+        "project": "agromax",
+        "slug": "resolution",
+        "title": "Spatial resolution",
+        "title_tr": "Mekânsal çözünürlük",
+        "subject": "pixel size and field boundaries",
+        "subject_tr": "piksel boyutu ve tarla sınırları",
+        "method": "Compare mixed pixels near field boundaries.",
+        "method_tr": "Tarla sınırlarındaki karışık pikselleri karşılaştır.",
+        "status": "Proposed study",
+        "status_tr": "Önerilen çalışma",
+        "sections": [
+            {
+                "id": "question",
+                "title": "Research question",
+                "title_tr": "Araştırma sorusu",
+                "description": "What can be learned from pixel size and field boundaries.",
+                "description_tr": "Şu konudan ne öğrenilebilir: piksel boyutu ve tarla sınırları.",
+                "check": "Compare mixed pixels near field boundaries.",
+                "check_tr": "Tarla sınırlarındaki karışık pikselleri karşılaştır.",
+                "completed": False
+            },
+            {
+                "id": "input",
+                "title": "Inputs",
+                "title_tr": "Girdiler",
+                "description": "Document the source and units of pixel size and field boundaries.",
+                "description_tr": "Kaynağını ve birimlerini belgeleyin: piksel boyutu ve tarla sınırları.",
+                "check": "Compare mixed pixels near field boundaries.",
+                "check_tr": "Tarla sınırlarındaki karışık pikselleri karşılaştır.",
+                "completed": False
+            },
+            {
+                "id": "baseline",
+                "title": "Baseline",
+                "title_tr": "Referans",
+                "description": "Establish a reproducible reference for pixel size and field boundaries.",
+                "description_tr": "Tekrarlanabilir bir referans oluşturun: piksel boyutu ve tarla sınırları.",
+                "check": "Compare mixed pixels near field boundaries.",
+                "check_tr": "Tarla sınırlarındaki karışık pikselleri karşılaştır.",
+                "completed": False
+            },
+            {
+                "id": "method",
+                "title": "Method",
+                "title_tr": "Yöntem",
+                "description": "Define a controlled procedure for pixel size and field boundaries.",
+                "description_tr": "Kontrollü bir yöntem tanımlayın: piksel boyutu ve tarla sınırları.",
+                "check": "Compare mixed pixels near field boundaries.",
+                "check_tr": "Tarla sınırlarındaki karışık pikselleri karşılaştır.",
+                "completed": False
+            },
+            {
+                "id": "validation",
+                "title": "Validation",
+                "title_tr": "Doğrulama",
+                "description": "Use independent checks for pixel size and field boundaries.",
+                "description_tr": "Bağımsız kontroller kullanın: piksel boyutu ve tarla sınırları.",
+                "check": "Compare mixed pixels near field boundaries.",
+                "check_tr": "Tarla sınırlarındaki karışık pikselleri karşılaştır.",
+                "completed": False
+            },
+            {
+                "id": "limitations",
+                "title": "Limitations",
+                "title_tr": "Sınırlamalar",
+                "description": "Record assumptions affecting pixel size and field boundaries.",
+                "description_tr": "Etkileyen varsayımları kaydedin: piksel boyutu ve tarla sınırları.",
+                "check": "Compare mixed pixels near field boundaries.",
+                "check_tr": "Tarla sınırlarındaki karışık pikselleri karşılaştır.",
+                "completed": False
+            },
+            {
+                "id": "evidence",
+                "title": "Evidence",
+                "title_tr": "Kanıt",
+                "description": "Retain original observations for pixel size and field boundaries.",
+                "description_tr": "Özgün gözlemleri saklayın: piksel boyutu ve tarla sınırları.",
+                "check": "Compare mixed pixels near field boundaries.",
+                "check_tr": "Tarla sınırlarındaki karışık pikselleri karşılaştır.",
+                "completed": False
+            },
+            {
+                "id": "next",
+                "title": "Next experiment",
+                "title_tr": "Sonraki deney",
+                "description": "Change one variable at a time when studying pixel size and field boundaries.",
+                "description_tr": "İncelerken bir seferde tek değişkeni değiştirin: piksel boyutu ve tarla sınırları.",
+                "check": "Compare mixed pixels near field boundaries.",
+                "check_tr": "Tarla sınırlarındaki karışık pikselleri karşılaştır.",
+                "completed": False
+            }
+        ]
+    },
+    {
+        "project": "agromax",
+        "slug": "calibration",
+        "title": "Radiometric calibration",
+        "title_tr": "Radyometrik kalibrasyon",
+        "subject": "sensor calibration metadata",
+        "subject_tr": "sensör kalibrasyon bilgisi",
+        "method": "Check reflectance scaling before calculating indices.",
+        "method_tr": "İndeks hesaplamadan önce yansıma ölçeklemesini kontrol et.",
+        "status": "Proposed study",
+        "status_tr": "Önerilen çalışma",
+        "sections": [
+            {
+                "id": "question",
+                "title": "Research question",
+                "title_tr": "Araştırma sorusu",
+                "description": "What can be learned from sensor calibration metadata.",
+                "description_tr": "Şu konudan ne öğrenilebilir: sensör kalibrasyon bilgisi.",
+                "check": "Check reflectance scaling before calculating indices.",
+                "check_tr": "İndeks hesaplamadan önce yansıma ölçeklemesini kontrol et.",
+                "completed": False
+            },
+            {
+                "id": "input",
+                "title": "Inputs",
+                "title_tr": "Girdiler",
+                "description": "Document the source and units of sensor calibration metadata.",
+                "description_tr": "Kaynağını ve birimlerini belgeleyin: sensör kalibrasyon bilgisi.",
+                "check": "Check reflectance scaling before calculating indices.",
+                "check_tr": "İndeks hesaplamadan önce yansıma ölçeklemesini kontrol et.",
+                "completed": False
+            },
+            {
+                "id": "baseline",
+                "title": "Baseline",
+                "title_tr": "Referans",
+                "description": "Establish a reproducible reference for sensor calibration metadata.",
+                "description_tr": "Tekrarlanabilir bir referans oluşturun: sensör kalibrasyon bilgisi.",
+                "check": "Check reflectance scaling before calculating indices.",
+                "check_tr": "İndeks hesaplamadan önce yansıma ölçeklemesini kontrol et.",
+                "completed": False
+            },
+            {
+                "id": "method",
+                "title": "Method",
+                "title_tr": "Yöntem",
+                "description": "Define a controlled procedure for sensor calibration metadata.",
+                "description_tr": "Kontrollü bir yöntem tanımlayın: sensör kalibrasyon bilgisi.",
+                "check": "Check reflectance scaling before calculating indices.",
+                "check_tr": "İndeks hesaplamadan önce yansıma ölçeklemesini kontrol et.",
+                "completed": False
+            },
+            {
+                "id": "validation",
+                "title": "Validation",
+                "title_tr": "Doğrulama",
+                "description": "Use independent checks for sensor calibration metadata.",
+                "description_tr": "Bağımsız kontroller kullanın: sensör kalibrasyon bilgisi.",
+                "check": "Check reflectance scaling before calculating indices.",
+                "check_tr": "İndeks hesaplamadan önce yansıma ölçeklemesini kontrol et.",
+                "completed": False
+            },
+            {
+                "id": "limitations",
+                "title": "Limitations",
+                "title_tr": "Sınırlamalar",
+                "description": "Record assumptions affecting sensor calibration metadata.",
+                "description_tr": "Etkileyen varsayımları kaydedin: sensör kalibrasyon bilgisi.",
+                "check": "Check reflectance scaling before calculating indices.",
+                "check_tr": "İndeks hesaplamadan önce yansıma ölçeklemesini kontrol et.",
+                "completed": False
+            },
+            {
+                "id": "evidence",
+                "title": "Evidence",
+                "title_tr": "Kanıt",
+                "description": "Retain original observations for sensor calibration metadata.",
+                "description_tr": "Özgün gözlemleri saklayın: sensör kalibrasyon bilgisi.",
+                "check": "Check reflectance scaling before calculating indices.",
+                "check_tr": "İndeks hesaplamadan önce yansıma ölçeklemesini kontrol et.",
+                "completed": False
+            },
+            {
+                "id": "next",
+                "title": "Next experiment",
+                "title_tr": "Sonraki deney",
+                "description": "Change one variable at a time when studying sensor calibration metadata.",
+                "description_tr": "İncelerken bir seferde tek değişkeni değiştirin: sensör kalibrasyon bilgisi.",
+                "check": "Check reflectance scaling before calculating indices.",
+                "check_tr": "İndeks hesaplamadan önce yansıma ölçeklemesini kontrol et.",
+                "completed": False
+            }
+        ]
+    },
+    {
+        "project": "agromax",
+        "slug": "registration",
+        "title": "Image registration",
+        "title_tr": "Görüntü hizalama",
+        "subject": "spatial alignment error",
+        "subject_tr": "mekânsal hizalama hatası",
+        "method": "Compare stable landmarks across observation dates.",
+        "method_tr": "Gözlem tarihleri arasında sabit yer işaretlerini karşılaştır.",
+        "status": "Proposed study",
+        "status_tr": "Önerilen çalışma",
+        "sections": [
+            {
+                "id": "question",
+                "title": "Research question",
+                "title_tr": "Araştırma sorusu",
+                "description": "What can be learned from spatial alignment error.",
+                "description_tr": "Şu konudan ne öğrenilebilir: mekânsal hizalama hatası.",
+                "check": "Compare stable landmarks across observation dates.",
+                "check_tr": "Gözlem tarihleri arasında sabit yer işaretlerini karşılaştır.",
+                "completed": False
+            },
+            {
+                "id": "input",
+                "title": "Inputs",
+                "title_tr": "Girdiler",
+                "description": "Document the source and units of spatial alignment error.",
+                "description_tr": "Kaynağını ve birimlerini belgeleyin: mekânsal hizalama hatası.",
+                "check": "Compare stable landmarks across observation dates.",
+                "check_tr": "Gözlem tarihleri arasında sabit yer işaretlerini karşılaştır.",
+                "completed": False
+            },
+            {
+                "id": "baseline",
+                "title": "Baseline",
+                "title_tr": "Referans",
+                "description": "Establish a reproducible reference for spatial alignment error.",
+                "description_tr": "Tekrarlanabilir bir referans oluşturun: mekânsal hizalama hatası.",
+                "check": "Compare stable landmarks across observation dates.",
+                "check_tr": "Gözlem tarihleri arasında sabit yer işaretlerini karşılaştır.",
+                "completed": False
+            },
+            {
+                "id": "method",
+                "title": "Method",
+                "title_tr": "Yöntem",
+                "description": "Define a controlled procedure for spatial alignment error.",
+                "description_tr": "Kontrollü bir yöntem tanımlayın: mekânsal hizalama hatası.",
+                "check": "Compare stable landmarks across observation dates.",
+                "check_tr": "Gözlem tarihleri arasında sabit yer işaretlerini karşılaştır.",
+                "completed": False
+            },
+            {
+                "id": "validation",
+                "title": "Validation",
+                "title_tr": "Doğrulama",
+                "description": "Use independent checks for spatial alignment error.",
+                "description_tr": "Bağımsız kontroller kullanın: mekânsal hizalama hatası.",
+                "check": "Compare stable landmarks across observation dates.",
+                "check_tr": "Gözlem tarihleri arasında sabit yer işaretlerini karşılaştır.",
+                "completed": False
+            },
+            {
+                "id": "limitations",
+                "title": "Limitations",
+                "title_tr": "Sınırlamalar",
+                "description": "Record assumptions affecting spatial alignment error.",
+                "description_tr": "Etkileyen varsayımları kaydedin: mekânsal hizalama hatası.",
+                "check": "Compare stable landmarks across observation dates.",
+                "check_tr": "Gözlem tarihleri arasında sabit yer işaretlerini karşılaştır.",
+                "completed": False
+            },
+            {
+                "id": "evidence",
+                "title": "Evidence",
+                "title_tr": "Kanıt",
+                "description": "Retain original observations for spatial alignment error.",
+                "description_tr": "Özgün gözlemleri saklayın: mekânsal hizalama hatası.",
+                "check": "Compare stable landmarks across observation dates.",
+                "check_tr": "Gözlem tarihleri arasında sabit yer işaretlerini karşılaştır.",
+                "completed": False
+            },
+            {
+                "id": "next",
+                "title": "Next experiment",
+                "title_tr": "Sonraki deney",
+                "description": "Change one variable at a time when studying spatial alignment error.",
+                "description_tr": "İncelerken bir seferde tek değişkeni değiştirin: mekânsal hizalama hatası.",
+                "check": "Compare stable landmarks across observation dates.",
+                "check_tr": "Gözlem tarihleri arasında sabit yer işaretlerini karşılaştır.",
+                "completed": False
+            }
+        ]
+    },
+    {
+        "project": "agromax",
+        "slug": "terrain",
+        "title": "Terrain model",
+        "title_tr": "Arazi modeli",
+        "subject": "elevation and slope",
+        "subject_tr": "yükseklik ve eğim",
+        "method": "Inspect elevation uncertainty before interpreting terrain.",
+        "method_tr": "Araziyi yorumlamadan önce yükseklik belirsizliğini incele.",
+        "status": "Proposed study",
+        "status_tr": "Önerilen çalışma",
+        "sections": [
+            {
+                "id": "question",
+                "title": "Research question",
+                "title_tr": "Araştırma sorusu",
+                "description": "What can be learned from elevation and slope.",
+                "description_tr": "Şu konudan ne öğrenilebilir: yükseklik ve eğim.",
+                "check": "Inspect elevation uncertainty before interpreting terrain.",
+                "check_tr": "Araziyi yorumlamadan önce yükseklik belirsizliğini incele.",
+                "completed": False
+            },
+            {
+                "id": "input",
+                "title": "Inputs",
+                "title_tr": "Girdiler",
+                "description": "Document the source and units of elevation and slope.",
+                "description_tr": "Kaynağını ve birimlerini belgeleyin: yükseklik ve eğim.",
+                "check": "Inspect elevation uncertainty before interpreting terrain.",
+                "check_tr": "Araziyi yorumlamadan önce yükseklik belirsizliğini incele.",
+                "completed": False
+            },
+            {
+                "id": "baseline",
+                "title": "Baseline",
+                "title_tr": "Referans",
+                "description": "Establish a reproducible reference for elevation and slope.",
+                "description_tr": "Tekrarlanabilir bir referans oluşturun: yükseklik ve eğim.",
+                "check": "Inspect elevation uncertainty before interpreting terrain.",
+                "check_tr": "Araziyi yorumlamadan önce yükseklik belirsizliğini incele.",
+                "completed": False
+            },
+            {
+                "id": "method",
+                "title": "Method",
+                "title_tr": "Yöntem",
+                "description": "Define a controlled procedure for elevation and slope.",
+                "description_tr": "Kontrollü bir yöntem tanımlayın: yükseklik ve eğim.",
+                "check": "Inspect elevation uncertainty before interpreting terrain.",
+                "check_tr": "Araziyi yorumlamadan önce yükseklik belirsizliğini incele.",
+                "completed": False
+            },
+            {
+                "id": "validation",
+                "title": "Validation",
+                "title_tr": "Doğrulama",
+                "description": "Use independent checks for elevation and slope.",
+                "description_tr": "Bağımsız kontroller kullanın: yükseklik ve eğim.",
+                "check": "Inspect elevation uncertainty before interpreting terrain.",
+                "check_tr": "Araziyi yorumlamadan önce yükseklik belirsizliğini incele.",
+                "completed": False
+            },
+            {
+                "id": "limitations",
+                "title": "Limitations",
+                "title_tr": "Sınırlamalar",
+                "description": "Record assumptions affecting elevation and slope.",
+                "description_tr": "Etkileyen 
