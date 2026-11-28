@@ -1798,4 +1798,218 @@ RESEARCH = [
                 "description": "Use independent checks for visibility and lighting.",
                 "description_tr": "Bağımsız kontroller kullanın: görünürlük ve aydınlatma.",
                 "check": "Compare images under repeatable lighting conditions.",
-                "check_tr": "Görüntüleri 
+                "check_tr": "Görüntüleri tekrarlanabilir aydınlatma koşullarında karşılaştır.",
+                "completed": False
+            },
+            {
+                "id": "limitations",
+                "title": "Limitations",
+                "title_tr": "Sınırlamalar",
+                "description": "Record assumptions affecting visibility and lighting.",
+                "description_tr": "Etkileyen varsayımları kaydedin: görünürlük ve aydınlatma.",
+                "check": "Compare images under repeatable lighting conditions.",
+                "check_tr": "Görüntüleri tekrarlanabilir aydınlatma koşullarında karşılaştır.",
+                "completed": False
+            },
+            {
+                "id": "evidence",
+                "title": "Evidence",
+                "title_tr": "Kanıt",
+                "description": "Retain original observations for visibility and lighting.",
+                "description_tr": "Özgün gözlemleri saklayın: görünürlük ve aydınlatma.",
+                "check": "Compare images under repeatable lighting conditions.",
+                "check_tr": "Görüntüleri tekrarlanabilir aydınlatma koşullarında karşılaştır.",
+                "completed": False
+            },
+            {
+                "id": "next",
+                "title": "Next experiment",
+                "title_tr": "Sonraki deney",
+                "description": "Change one variable at a time when studying visibility and lighting.",
+                "description_tr": "İncelerken bir seferde tek değişkeni değiştirin: görünürlük ve aydınlatma.",
+                "check": "Compare images under repeatable lighting conditions.",
+                "check_tr": "Görüntüleri tekrarlanabilir aydınlatma koşullarında karşılaştır.",
+                "completed": False
+            }
+        ]
+    },
+    {
+        "project": "roboserpentis",
+        "slug": "joints",
+        "title": "Joint geometry",
+        "title_tr": "Eklem geometrisi",
+        "subject": "joint range of motion",
+        "subject_tr": "eklem hareket aralığı",
+        "method": "Check mechanical clearance throughout the intended motion.",
+        "method_tr": "Hedeflenen hareket boyunca mekanik boşluğu kontrol et.",
+        "status": "Proposed study",
+        "status_tr": "Önerilen çalışma",
+        "sections": [
+            {
+                "id": "question",
+                "title": "Research question",
+                "title_tr": "Araştırma sorusu",
+                "description": "What can be learned from joint range of motion.",
+                "description_tr": "Şu konudan ne öğrenilebilir: eklem hareket aralığı.",
+                "check": "Check mechanical clearance throughout the intended motion.",
+                "check_tr": "Hedeflenen hareket boyunca mekanik boşluğu kontrol et.",
+                "completed": False
+            },
+            {
+                "id": "input",
+                "title": "Inputs",
+                "title_tr": "Girdiler",
+                "description": "Document the source and units of joint range of motion.",
+                "description_tr": "Kaynağını ve birimlerini belgeleyin: eklem hareket aralığı.",
+                "check": "Check mechanical clearance throughout the intended motion.",
+                "check_tr": "Hedeflenen hareket boyunca mekanik boşluğu kontrol et.",
+                "completed": False
+            },
+            {
+                "id": "baseline",
+                "title": "Baseline",
+                "title_tr": "Referans",
+                "description": "Establish a reproducible reference for joint range of motion.",
+                "description_tr": "Tekrarlanabilir bir referans oluşturun: eklem hareket aralığı.",
+                "check": "Check mechanical clearance throughout the intended motion.",
+                "check_tr": "Hedeflenen hareket boyunca mekanik boşluğu kontrol et.",
+                "completed": False
+            },
+            {
+                "id": "method",
+                "title": "Method",
+                "title_tr": "Yöntem",
+                "description": "Define a controlled procedure for joint range of motion.",
+                "description_tr": "Kontrollü bir yöntem tanımlayın: eklem hareket aralığı.",
+                "check": "Check mechanical clearance throughout the intended motion.",
+                "check_tr": "Hedeflenen hareket boyunca mekanik boşluğu kontrol et.",
+                "completed": False
+            },
+            {
+                "id": "validation",
+                "title": "Validation",
+                "title_tr": "Doğrulama",
+                "description": "Use independent checks for joint range of motion.",
+                "description_tr": "Bağımsız kontroller kullanın: eklem hareket aralığı.",
+                "check": "Check mechanical clearance throughout the intended motion.",
+                "check_tr": "Hedeflenen hareket boyunca mekanik boşluğu kontrol et.",
+                "completed": False
+            },
+            {
+                "id": "limitations",
+                "title": "Limitations",
+                "title_tr": "Sınırlamalar",
+                "description": "Record assumptions affecting joint range of motion.",
+                "description_tr": "Etkileyen varsayımları kaydedin: eklem hareket aralığı.",
+                "check": "Check mechanical clearance throughout the intended motion.",
+                "check_tr": "Hedeflenen hareket boyunca mekanik boşluğu kontrol et.",
+                "completed": False
+            },
+            {
+                "id": "evidence",
+                "title": "Evidence",
+                "title_tr": "Kanıt",
+                "description": "Retain original observations for joint range of motion.",
+                "description_tr": "Özgün gözlemleri saklayın: eklem hareket aralığı.",
+                "check": "Check mechanical clearance throughout the intended motion.",
+                "check_tr": "Hedeflenen hareket boyunca mekanik boşluğu kontrol et.",
+                "completed": False
+            },
+            {
+                "id": "next",
+                "title": "Next experiment",
+                "title_tr": "Sonraki deney",
+                "description": "Change one variable at a time when studying joint range of motion.",
+                "description_tr": "İncelerken bir seferde tek değişkeni değiştirin: eklem hareket aralığı.",
+                "check": "Check mechanical clearance throughout the intended motion.",
+                "check_tr": "Hedeflenen hareket boyunca mekanik boşluğu kontrol et.",
+                "completed": False
+            }
+        ]
+    },
+    {
+        "project": "roboserpentis",
+        "slug": "gait",
+        "title": "Locomotion patterns",
+        "title_tr": "Hareket örüntüleri",
+        "subject": "phase offsets between joints",
+        "subject_tr": "eklemler arası faz farkları",
+        "method": "Compare simulated gait patterns on defined terrain.",
+        "method_tr": "Simüle edilen hareket örüntülerini tanımlı zeminde karşılaştır.",
+        "status": "Proposed study",
+        "status_tr": "Önerilen çalışma",
+        "sections": [
+            {
+                "id": "question",
+                "title": "Research question",
+                "title_tr": "Araştırma sorusu",
+                "description": "What can be learned from phase offsets between joints.",
+                "description_tr": "Şu konudan ne öğrenilebilir: eklemler arası faz farkları.",
+                "check": "Compare simulated gait patterns on defined terrain.",
+                "check_tr": "Simüle edilen hareket örüntülerini tanımlı zeminde karşılaştır.",
+                "completed": False
+            },
+            {
+                "id": "input",
+                "title": "Inputs",
+                "title_tr": "Girdiler",
+                "description": "Document the source and units of phase offsets between joints.",
+                "description_tr": "Kaynağını ve birimlerini belgeleyin: eklemler arası faz farkları.",
+                "check": "Compare simulated gait patterns on defined terrain.",
+                "check_tr": "Simüle edilen hareket örüntülerini tanımlı zeminde karşılaştır.",
+                "completed": False
+            },
+            {
+                "id": "baseline",
+                "title": "Baseline",
+                "title_tr": "Referans",
+                "description": "Establish a reproducible reference for phase offsets between joints.",
+                "description_tr": "Tekrarlanabilir bir referans oluşturun: eklemler arası faz farkları.",
+                "check": "Compare simulated gait patterns on defined terrain.",
+                "check_tr": "Simüle edilen hareket örüntülerini tanımlı zeminde karşılaştır.",
+                "completed": False
+            },
+            {
+                "id": "method",
+                "title": "Method",
+                "title_tr": "Yöntem",
+                "description": "Define a controlled procedure for phase offsets between joints.",
+                "description_tr": "Kontrollü bir yöntem tanımlayın: eklemler arası faz farkları.",
+                "check": "Compare simulated gait patterns on defined terrain.",
+                "check_tr": "Simüle edilen hareket örüntülerini tanımlı zeminde karşılaştır.",
+                "completed": False
+            },
+            {
+                "id": "validation",
+                "title": "Validation",
+                "title_tr": "Doğrulama",
+                "description": "Use independent checks for phase offsets between joints.",
+                "description_tr": "Bağımsız kontroller kullanın: eklemler arası faz farkları.",
+                "check": "Compare simulated gait patterns on defined terrain.",
+                "check_tr": "Simüle edilen hareket örüntülerini tanımlı zeminde karşılaştır.",
+                "completed": False
+            },
+            {
+                "id": "limitations",
+                "title": "Limitations",
+                "title_tr": "Sınırlamalar",
+                "description": "Record assumptions affecting phase offsets between joints.",
+                "description_tr": "Etkileyen varsayımları kaydedin: eklemler arası faz farkları.",
+                "check": "Compare simulated gait patterns on defined terrain.",
+                "check_tr": "Simüle edilen hareket örüntülerini tanımlı zeminde karşılaştır.",
+                "completed": False
+            },
+            {
+                "id": "evidence",
+                "title": "Evidence",
+                "title_tr": "Kanıt",
+                "description": "Retain original observations for phase offsets between joints.",
+                "description_tr": "Özgün gözlemleri saklayın: eklemler arası faz farkları.",
+                "check": "Compare simulated gait patterns on defined terrain.",
+                "check_tr": "Simüle edilen hareket örüntülerini tanımlı zeminde karşılaştır.",
+                "completed": False
+            },
+            {
+                "id": "next",
+                "title": "Next experiment",
+                "title_tr": "Sonraki 
