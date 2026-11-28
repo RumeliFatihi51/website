@@ -940,4 +940,216 @@ RESEARCH = [
                 "title": "Method",
                 "title_tr": "Yöntem",
                 "description": "Define a controlled procedure for repeated field observations.",
-                "description_tr": "Kontrollü bir yöntem 
+                "description_tr": "Kontrollü bir yöntem tanımlayın: tekrarlanan tarla gözlemleri.",
+                "check": "Compare observations at consistent growth stages.",
+                "check_tr": "Gözlemleri benzer büyüme evrelerinde karşılaştır.",
+                "completed": False
+            },
+            {
+                "id": "validation",
+                "title": "Validation",
+                "title_tr": "Doğrulama",
+                "description": "Use independent checks for repeated field observations.",
+                "description_tr": "Bağımsız kontroller kullanın: tekrarlanan tarla gözlemleri.",
+                "check": "Compare observations at consistent growth stages.",
+                "check_tr": "Gözlemleri benzer büyüme evrelerinde karşılaştır.",
+                "completed": False
+            },
+            {
+                "id": "limitations",
+                "title": "Limitations",
+                "title_tr": "Sınırlamalar",
+                "description": "Record assumptions affecting repeated field observations.",
+                "description_tr": "Etkileyen varsayımları kaydedin: tekrarlanan tarla gözlemleri.",
+                "check": "Compare observations at consistent growth stages.",
+                "check_tr": "Gözlemleri benzer büyüme evrelerinde karşılaştır.",
+                "completed": False
+            },
+            {
+                "id": "evidence",
+                "title": "Evidence",
+                "title_tr": "Kanıt",
+                "description": "Retain original observations for repeated field observations.",
+                "description_tr": "Özgün gözlemleri saklayın: tekrarlanan tarla gözlemleri.",
+                "check": "Compare observations at consistent growth stages.",
+                "check_tr": "Gözlemleri benzer büyüme evrelerinde karşılaştır.",
+                "completed": False
+            },
+            {
+                "id": "next",
+                "title": "Next experiment",
+                "title_tr": "Sonraki deney",
+                "description": "Change one variable at a time when studying repeated field observations.",
+                "description_tr": "İncelerken bir seferde tek değişkeni değiştirin: tekrarlanan tarla gözlemleri.",
+                "check": "Compare observations at consistent growth stages.",
+                "check_tr": "Gözlemleri benzer büyüme evrelerinde karşılaştır.",
+                "completed": False
+            }
+        ]
+    },
+    {
+        "project": "agromax",
+        "slug": "missions",
+        "title": "Inspection missions",
+        "title_tr": "İnceleme görevleri",
+        "subject": "georeferenced observation points",
+        "subject_tr": "coğrafi referanslı gözlem noktaları",
+        "method": "Validate waypoint geometry in simulation before field use.",
+        "method_tr": "Saha kullanımından önce görev noktalarını simülasyonda doğrula.",
+        "status": "Proposed study",
+        "status_tr": "Önerilen çalışma",
+        "sections": [
+            {
+                "id": "question",
+                "title": "Research question",
+                "title_tr": "Araştırma sorusu",
+                "description": "What can be learned from georeferenced observation points.",
+                "description_tr": "Şu konudan ne öğrenilebilir: coğrafi referanslı gözlem noktaları.",
+                "check": "Validate waypoint geometry in simulation before field use.",
+                "check_tr": "Saha kullanımından önce görev noktalarını simülasyonda doğrula.",
+                "completed": False
+            },
+            {
+                "id": "input",
+                "title": "Inputs",
+                "title_tr": "Girdiler",
+                "description": "Document the source and units of georeferenced observation points.",
+                "description_tr": "Kaynağını ve birimlerini belgeleyin: coğrafi referanslı gözlem noktaları.",
+                "check": "Validate waypoint geometry in simulation before field use.",
+                "check_tr": "Saha kullanımından önce görev noktalarını simülasyonda doğrula.",
+                "completed": False
+            },
+            {
+                "id": "baseline",
+                "title": "Baseline",
+                "title_tr": "Referans",
+                "description": "Establish a reproducible reference for georeferenced observation points.",
+                "description_tr": "Tekrarlanabilir bir referans oluşturun: coğrafi referanslı gözlem noktaları.",
+                "check": "Validate waypoint geometry in simulation before field use.",
+                "check_tr": "Saha kullanımından önce görev noktalarını simülasyonda doğrula.",
+                "completed": False
+            },
+            {
+                "id": "method",
+                "title": "Method",
+                "title_tr": "Yöntem",
+                "description": "Define a controlled procedure for georeferenced observation points.",
+                "description_tr": "Kontrollü bir yöntem tanımlayın: coğrafi referanslı gözlem noktaları.",
+                "check": "Validate waypoint geometry in simulation before field use.",
+                "check_tr": "Saha kullanımından önce görev noktalarını simülasyonda doğrula.",
+                "completed": False
+            },
+            {
+                "id": "validation",
+                "title": "Validation",
+                "title_tr": "Doğrulama",
+                "description": "Use independent checks for georeferenced observation points.",
+                "description_tr": "Bağımsız kontroller kullanın: coğrafi referanslı gözlem noktaları.",
+                "check": "Validate waypoint geometry in simulation before field use.",
+                "check_tr": "Saha kullanımından önce görev noktalarını simülasyonda doğrula.",
+                "completed": False
+            },
+            {
+                "id": "limitations",
+                "title": "Limitations",
+                "title_tr": "Sınırlamalar",
+                "description": "Record assumptions affecting georeferenced observation points.",
+                "description_tr": "Etkileyen varsayımları kaydedin: coğrafi referanslı gözlem noktaları.",
+                "check": "Validate waypoint geometry in simulation before field use.",
+                "check_tr": "Saha kullanımından önce görev noktalarını simülasyonda doğrula.",
+                "completed": False
+            },
+            {
+                "id": "evidence",
+                "title": "Evidence",
+                "title_tr": "Kanıt",
+                "description": "Retain original observations for georeferenced observation points.",
+                "description_tr": "Özgün gözlemleri saklayın: coğrafi referanslı gözlem noktaları.",
+                "check": "Validate waypoint geometry in simulation before field use.",
+                "check_tr": "Saha kullanımından önce görev noktalarını simülasyonda doğrula.",
+                "completed": False
+            },
+            {
+                "id": "next",
+                "title": "Next experiment",
+                "title_tr": "Sonraki deney",
+                "description": "Change one variable at a time when studying georeferenced observation points.",
+                "description_tr": "İncelerken bir seferde tek değişkeni değiştirin: coğrafi referanslı gözlem noktaları.",
+                "check": "Validate waypoint geometry in simulation before field use.",
+                "check_tr": "Saha kullanımından önce görev noktalarını simülasyonda doğrula.",
+                "completed": False
+            }
+        ]
+    },
+    {
+        "project": "agromax",
+        "slug": "sampling",
+        "title": "Field sampling",
+        "title_tr": "Tarla örneklemesi",
+        "subject": "ground reference samples",
+        "subject_tr": "yer referans örnekleri",
+        "method": "Use independent field observations to check remote measurements.",
+        "method_tr": "Uzaktan ölçümleri bağımsız saha gözlemleriyle kontrol et.",
+        "status": "Proposed study",
+        "status_tr": "Önerilen çalışma",
+        "sections": [
+            {
+                "id": "question",
+                "title": "Research question",
+                "title_tr": "Araştırma sorusu",
+                "description": "What can be learned from ground reference samples.",
+                "description_tr": "Şu konudan ne öğrenilebilir: yer referans örnekleri.",
+                "check": "Use independent field observations to check remote measurements.",
+                "check_tr": "Uzaktan ölçümleri bağımsız saha gözlemleriyle kontrol et.",
+                "completed": False
+            },
+            {
+                "id": "input",
+                "title": "Inputs",
+                "title_tr": "Girdiler",
+                "description": "Document the source and units of ground reference samples.",
+                "description_tr": "Kaynağını ve birimlerini belgeleyin: yer referans örnekleri.",
+                "check": "Use independent field observations to check remote measurements.",
+                "check_tr": "Uzaktan ölçümleri bağımsız saha gözlemleriyle kontrol et.",
+                "completed": False
+            },
+            {
+                "id": "baseline",
+                "title": "Baseline",
+                "title_tr": "Referans",
+                "description": "Establish a reproducible reference for ground reference samples.",
+                "description_tr": "Tekrarlanabilir bir referans oluşturun: yer referans örnekleri.",
+                "check": "Use independent field observations to check remote measurements.",
+                "check_tr": "Uzaktan ölçümleri bağımsız saha gözlemleriyle kontrol et.",
+                "completed": False
+            },
+            {
+                "id": "method",
+                "title": "Method",
+                "title_tr": "Yöntem",
+                "description": "Define a controlled procedure for ground reference samples.",
+                "description_tr": "Kontrollü bir yöntem tanımlayın: yer referans örnekleri.",
+                "check": "Use independent field observations to check remote measurements.",
+                "check_tr": "Uzaktan ölçümleri bağımsız saha gözlemleriyle kontrol et.",
+                "completed": False
+            },
+            {
+                "id": "validation",
+                "title": "Validation",
+                "title_tr": "Doğrulama",
+                "description": "Use independent checks for ground reference samples.",
+                "description_tr": "Bağımsız kontroller kullanın: yer referans örnekleri.",
+                "check": "Use independent field observations to check remote measurements.",
+                "check_tr": "Uzaktan ölçümleri bağımsız saha gözlemleriyle kontrol et.",
+                "completed": False
+            },
+            {
+                "id": "limitations",
+                "title": "Limitations",
+                "title_tr": "Sınırlamalar",
+                "description": "Record assumptions affecting ground reference samples.",
+                "description_tr": "Etkileyen varsayımları kaydedin: yer referans örnekleri.",
+                "check": "Use independent field observations to check remote measurements.",
+                "check_tr": "Uzaktan ölçümleri bağımsız saha gözlemleriyle kontrol et.",
+                "completed": False
+            
