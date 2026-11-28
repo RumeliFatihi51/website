@@ -1152,4 +1152,198 @@ RESEARCH = [
                 "check": "Use independent field observations to check remote measurements.",
                 "check_tr": "Uzaktan ölçümleri bağımsız saha gözlemleriyle kontrol et.",
                 "completed": False
-            
+            },
+            {
+                "id": "evidence",
+                "title": "Evidence",
+                "title_tr": "Kanıt",
+                "description": "Retain original observations for ground reference samples.",
+                "description_tr": "Özgün gözlemleri saklayın: yer referans örnekleri.",
+                "check": "Use independent field observations to check remote measurements.",
+                "check_tr": "Uzaktan ölçümleri bağımsız saha gözlemleriyle kontrol et.",
+                "completed": False
+            },
+            {
+                "id": "next",
+                "title": "Next experiment",
+                "title_tr": "Sonraki deney",
+                "description": "Change one variable at a time when studying ground reference samples.",
+                "description_tr": "İncelerken bir seferde tek değişkeni değiştirin: yer referans örnekleri.",
+                "check": "Use independent field observations to check remote measurements.",
+                "check_tr": "Uzaktan ölçümleri bağımsız saha gözlemleriyle kontrol et.",
+                "completed": False
+            }
+        ]
+    },
+    {
+        "project": "agromax",
+        "slug": "uncertainty",
+        "title": "Uncertainty",
+        "title_tr": "Belirsizlik",
+        "subject": "measurement and model uncertainty",
+        "subject_tr": "ölçüm ve model belirsizliği",
+        "method": "Report missing observations instead of filling them with invented values.",
+        "method_tr": "Eksik gözlemleri uydurma değerlerle doldurmak yerine bildir.",
+        "status": "Proposed study",
+        "status_tr": "Önerilen çalışma",
+        "sections": [
+            {
+                "id": "question",
+                "title": "Research question",
+                "title_tr": "Araştırma sorusu",
+                "description": "What can be learned from measurement and model uncertainty.",
+                "description_tr": "Şu konudan ne öğrenilebilir: ölçüm ve model belirsizliği.",
+                "check": "Report missing observations instead of filling them with invented values.",
+                "check_tr": "Eksik gözlemleri uydurma değerlerle doldurmak yerine bildir.",
+                "completed": False
+            },
+            {
+                "id": "input",
+                "title": "Inputs",
+                "title_tr": "Girdiler",
+                "description": "Document the source and units of measurement and model uncertainty.",
+                "description_tr": "Kaynağını ve birimlerini belgeleyin: ölçüm ve model belirsizliği.",
+                "check": "Report missing observations instead of filling them with invented values.",
+                "check_tr": "Eksik gözlemleri uydurma değerlerle doldurmak yerine bildir.",
+                "completed": False
+            },
+            {
+                "id": "baseline",
+                "title": "Baseline",
+                "title_tr": "Referans",
+                "description": "Establish a reproducible reference for measurement and model uncertainty.",
+                "description_tr": "Tekrarlanabilir bir referans oluşturun: ölçüm ve model belirsizliği.",
+                "check": "Report missing observations instead of filling them with invented values.",
+                "check_tr": "Eksik gözlemleri uydurma değerlerle doldurmak yerine bildir.",
+                "completed": False
+            },
+            {
+                "id": "method",
+                "title": "Method",
+                "title_tr": "Yöntem",
+                "description": "Define a controlled procedure for measurement and model uncertainty.",
+                "description_tr": "Kontrollü bir yöntem tanımlayın: ölçüm ve model belirsizliği.",
+                "check": "Report missing observations instead of filling them with invented values.",
+                "check_tr": "Eksik gözlemleri uydurma değerlerle doldurmak yerine bildir.",
+                "completed": False
+            },
+            {
+                "id": "validation",
+                "title": "Validation",
+                "title_tr": "Doğrulama",
+                "description": "Use independent checks for measurement and model uncertainty.",
+                "description_tr": "Bağımsız kontroller kullanın: ölçüm ve model belirsizliği.",
+                "check": "Report missing observations instead of filling them with invented values.",
+                "check_tr": "Eksik gözlemleri uydurma değerlerle doldurmak yerine bildir.",
+                "completed": False
+            },
+            {
+                "id": "limitations",
+                "title": "Limitations",
+                "title_tr": "Sınırlamalar",
+                "description": "Record assumptions affecting measurement and model uncertainty.",
+                "description_tr": "Etkileyen varsayımları kaydedin: ölçüm ve model belirsizliği.",
+                "check": "Report missing observations instead of filling them with invented values.",
+                "check_tr": "Eksik gözlemleri uydurma değerlerle doldurmak yerine bildir.",
+                "completed": False
+            },
+            {
+                "id": "evidence",
+                "title": "Evidence",
+                "title_tr": "Kanıt",
+                "description": "Retain original observations for measurement and model uncertainty.",
+                "description_tr": "Özgün gözlemleri saklayın: ölçüm ve model belirsizliği.",
+                "check": "Report missing observations instead of filling them with invented values.",
+                "check_tr": "Eksik gözlemleri uydurma değerlerle doldurmak yerine bildir.",
+                "completed": False
+            },
+            {
+                "id": "next",
+                "title": "Next experiment",
+                "title_tr": "Sonraki deney",
+                "description": "Change one variable at a time when studying measurement and model uncertainty.",
+                "description_tr": "İncelerken bir seferde tek değişkeni değiştirin: ölçüm ve model belirsizliği.",
+                "check": "Report missing observations instead of filling them with invented values.",
+                "check_tr": "Eksik gözlemleri uydurma değerlerle doldurmak yerine bildir.",
+                "completed": False
+            }
+        ]
+    },
+    {
+        "project": "yakamoz",
+        "slug": "buoyancy",
+        "title": "Buoyancy",
+        "title_tr": "Yüzdürme",
+        "subject": "displaced fluid volume",
+        "subject_tr": "yer değiştiren sıvı hacmi",
+        "method": "Compare estimated buoyancy and total mass before a controlled test.",
+        "method_tr": "Kontrollü testten önce tahmini kaldırma kuvveti ve toplam kütleyi karşılaştır.",
+        "status": "Proposed study",
+        "status_tr": "Önerilen çalışma",
+        "sections": [
+            {
+                "id": "question",
+                "title": "Research question",
+                "title_tr": "Araştırma sorusu",
+                "description": "What can be learned from displaced fluid volume.",
+                "description_tr": "Şu konudan ne öğrenilebilir: yer değiştiren sıvı hacmi.",
+                "check": "Compare estimated buoyancy and total mass before a controlled test.",
+                "check_tr": "Kontrollü testten önce tahmini kaldırma kuvveti ve toplam kütleyi karşılaştır.",
+                "completed": False
+            },
+            {
+                "id": "input",
+                "title": "Inputs",
+                "title_tr": "Girdiler",
+                "description": "Document the source and units of displaced fluid volume.",
+                "description_tr": "Kaynağını ve birimlerini belgeleyin: yer değiştiren sıvı hacmi.",
+                "check": "Compare estimated buoyancy and total mass before a controlled test.",
+                "check_tr": "Kontrollü testten önce tahmini kaldırma kuvveti ve toplam kütleyi karşılaştır.",
+                "completed": False
+            },
+            {
+                "id": "baseline",
+                "title": "Baseline",
+                "title_tr": "Referans",
+                "description": "Establish a reproducible reference for displaced fluid volume.",
+                "description_tr": "Tekrarlanabilir bir referans oluşturun: yer değiştiren sıvı hacmi.",
+                "check": "Compare estimated buoyancy and total mass before a controlled test.",
+                "check_tr": "Kontrollü testten önce tahmini kaldırma kuvveti ve toplam kütleyi karşılaştır.",
+                "completed": False
+            },
+            {
+                "id": "method",
+                "title": "Method",
+                "title_tr": "Yöntem",
+                "description": "Define a controlled procedure for displaced fluid volume.",
+                "description_tr": "Kontrollü bir yöntem tanımlayın: yer değiştiren sıvı hacmi.",
+                "check": "Compare estimated buoyancy and total mass before a controlled test.",
+                "check_tr": "Kontrollü testten önce tahmini kaldırma kuvveti ve toplam kütleyi karşılaştır.",
+                "completed": False
+            },
+            {
+                "id": "validation",
+                "title": "Validation",
+                "title_tr": "Doğrulama",
+                "description": "Use independent checks for displaced fluid volume.",
+                "description_tr": "Bağımsız kontroller kullanın: yer değiştiren sıvı hacmi.",
+                "check": "Compare estimated buoyancy and total mass before a controlled test.",
+                "check_tr": "Kontrollü testten önce tahmini kaldırma kuvveti ve toplam kütleyi karşılaştır.",
+                "completed": False
+            },
+            {
+                "id": "limitations",
+                "title": "Limitations",
+                "title_tr": "Sınırlamalar",
+                "description": "Record assumptions affecting displaced fluid volume.",
+                "description_tr": "Etkileyen varsayımları kaydedin: yer değiştiren sıvı hacmi.",
+                "check": "Compare estimated buoyancy and total mass before a controlled test.",
+                "check_tr": "Kontrollü testten önce tahmini kaldırma kuvveti ve toplam kütleyi karşılaştır.",
+                "completed": False
+            },
+            {
+                "id": "evidence",
+                "title": "Evidence",
+                "title_tr": "Kanıt",
+                "description": "Retain original observations for displaced fluid volume.",
+                "description_tr": "Özgün gözlemleri saklayın: 
