@@ -494,10 +494,16 @@ def detail (p ,i ):
     return shell (p ['name']+' — '+NAME ,f'''<article class="detail"><a class="link" href="/#projects">{bi ('← All projects','← Tüm projeler')}</a><div style="margin-top:45px">{label (p ['category'],p ['category'])}<h1>{e (p ['name'])}</h1><p class="lead">{bi (p ['en'],p ['tr'])}</p><div class="meta" style="margin-top:20px">{bi (p ['status'],p ['status_tr'])}</div></div><div class="visual">{art (p ,i )}</div><section class="split"><h2>{bi ('The problem.','Problem.')}</h2><div class="copy"><p>{bi (p ['problem'],p ['problem_tr'])}</p></div></section><section class="split"><h2>{bi ('The approach.','Yaklaşım.')}</h2><div class="copy"><p>{bi (p ['approach'],p ['approach_tr'])}</p></div></section><section class="split"><h2>{bi ('Technical focus.','Teknik odak.')}</h2><p class="lead">{e (p ['tech'])}</p></section><section><h2>{bi ('Next steps.','Sonraki adımlar.')}</h2><p style="margin-top:18px;color:var(--muted)">{bi ('Development logs, real prototype images and verified results can be added as work progresses.','Çalışmalar ilerledikçe geliştirme kayıtları, gerçek prototip görselleri ve doğrulanmış sonuçlar eklenebilir.')}</p></section></article>''',p ['en'])
 def pages ():
     return {'/':home (),**{'/projects/'+p ['id']:detail (p ,i )for i ,p in enumerate (PROJECTS )}}
-def export ():
-    root =Path ('portfolio_export');root .mkdir (exist_ok =True )
+def export (base_url =''):
+    root =Path (__file__).resolve ().parent /'portfolio_export';root .mkdir (exist_ok =True )
+    base_prefix =base_url .rstrip ('/')
     for route ,html in pages ().items ():
+        if base_prefix :
+            html =html .replace ('href="/',f'href="{base_prefix}/')
         target =root /route .lstrip ('/')/'index.html';target .parent .mkdir (parents =True ,exist_ok =True );target .write_text (html ,encoding ='utf-8')
+    if base_prefix :
+        not_found =shell ('Not found',f'<section><h2>404</h2><a href="{base_prefix}/">Return home</a></section>')
+        (root /'404.html').write_text (not_found ,encoding ='utf-8')
     print ('Exported:',root .resolve ())
 class Handler (BaseHTTPRequestHandler ):
     def do_GET (self ):
@@ -5161,6 +5167,7 @@ def main ():
     parser =ArgumentParser (description ='Single-file engineering portfolio')
     parser .add_argument ('--port',type =int ,default =8000 )
     parser .add_argument ('--export',action ='store_true')
+    parser .add_argument ('--base',type =str ,default ='',help ='Base path prefix (e.g. /website)')
     parser .add_argument ('--check',action ='store_true')
     args =parser .parse_args ()
     if args .check :
@@ -5168,7 +5175,7 @@ def main ():
         assert all ('<!doctype html>'in page for page in pages ().values ())
         print (f'Validated {len (pages ())} generated pages.')
     elif args .export :
-        export ()
+        export (args .base )
     else :
         print (f'Portfolio: http://127.0.0.1:{args .port }')
         try :

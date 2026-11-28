@@ -2,6 +2,8 @@
 
 Kişisel portfolyom, üzerinde çalıştığım projeler ve teknik araştırma notlarımı tuttuğum web sitesi.
 
+Canlı adres: https://rumelifatihi51.github.io/website/
+
 Herhangi bir framework (React, Vue vb.) ya da harici paket kurmakla uğraşmamak için projeyi tek bir Python dosyasında (`site.py`), sadece Python'ın standart kütüphanesini kullanarak yazdım. Harici bir bağımlılığı (`pip install` vs.) yoktur.
 
 ### Nasıl çalıştırılır?
