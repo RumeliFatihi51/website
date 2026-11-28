@@ -3310,4 +3310,653 @@ RESEARCH = [
                 "title": "Limitations",
                 "title_tr": "Sınırlamalar",
                 "description": "Record assumptions affecting elevation and slope.",
-                "description_tr": "Etkileyen 
+                "description_tr": "Etkileyen varsayımları kaydedin: yükseklik ve eğim.",
+                "check": "Inspect elevation uncertainty before interpreting terrain.",
+                "check_tr": "Araziyi yorumlamadan önce yükseklik belirsizliğini incele.",
+                "completed": False
+            },
+            {
+                "id": "evidence",
+                "title": "Evidence",
+                "title_tr": "Kanıt",
+                "description": "Retain original observations for elevation and slope.",
+                "description_tr": "Özgün gözlemleri saklayın: yükseklik ve eğim.",
+                "check": "Inspect elevation uncertainty before interpreting terrain.",
+                "check_tr": "Araziyi yorumlamadan önce yükseklik belirsizliğini incele.",
+                "completed": False
+            },
+            {
+                "id": "next",
+                "title": "Next experiment",
+                "title_tr": "Sonraki deney",
+                "description": "Change one variable at a time when studying elevation and slope.",
+                "description_tr": "İncelerken bir seferde tek değişkeni değiştirin: yükseklik ve eğim.",
+                "check": "Inspect elevation uncertainty before interpreting terrain.",
+                "check_tr": "Araziyi yorumlamadan önce yükseklik belirsizliğini incele.",
+                "completed": False
+            }
+        ]
+    },
+    {
+        "project": "agromax",
+        "slug": "zones",
+        "title": "Management zones",
+        "title_tr": "Yönetim bölgeleri",
+        "subject": "spatial variability",
+        "subject_tr": "mekânsal değişkenlik",
+        "method": "Check whether proposed zones remain stable over time.",
+        "method_tr": "Önerilen bölgelerin zaman içinde kararlı kalıp kalmadığını kontrol et.",
+        "status": "Proposed study",
+        "status_tr": "Önerilen çalışma",
+        "sections": [
+            {
+                "id": "question",
+                "title": "Research question",
+                "title_tr": "Araştırma sorusu",
+                "description": "What can be learned from spatial variability.",
+                "description_tr": "Şu konudan ne öğrenilebilir: mekânsal değişkenlik.",
+                "check": "Check whether proposed zones remain stable over time.",
+                "check_tr": "Önerilen bölgelerin zaman içinde kararlı kalıp kalmadığını kontrol et.",
+                "completed": False
+            },
+            {
+                "id": "input",
+                "title": "Inputs",
+                "title_tr": "Girdiler",
+                "description": "Document the source and units of spatial variability.",
+                "description_tr": "Kaynağını ve birimlerini belgeleyin: mekânsal değişkenlik.",
+                "check": "Check whether proposed zones remain stable over time.",
+                "check_tr": "Önerilen bölgelerin zaman içinde kararlı kalıp kalmadığını kontrol et.",
+                "completed": False
+            },
+            {
+                "id": "baseline",
+                "title": "Baseline",
+                "title_tr": "Referans",
+                "description": "Establish a reproducible reference for spatial variability.",
+                "description_tr": "Tekrarlanabilir bir referans oluşturun: mekânsal değişkenlik.",
+                "check": "Check whether proposed zones remain stable over time.",
+                "check_tr": "Önerilen bölgelerin zaman içinde kararlı kalıp kalmadığını kontrol et.",
+                "completed": False
+            },
+            {
+                "id": "method",
+                "title": "Method",
+                "title_tr": "Yöntem",
+                "description": "Define a controlled procedure for spatial variability.",
+                "description_tr": "Kontrollü bir yöntem tanımlayın: mekânsal değişkenlik.",
+                "check": "Check whether proposed zones remain stable over time.",
+                "check_tr": "Önerilen bölgelerin zaman içinde kararlı kalıp kalmadığını kontrol et.",
+                "completed": False
+            },
+            {
+                "id": "validation",
+                "title": "Validation",
+                "title_tr": "Doğrulama",
+                "description": "Use independent checks for spatial variability.",
+                "description_tr": "Bağımsız kontroller kullanın: mekânsal değişkenlik.",
+                "check": "Check whether proposed zones remain stable over time.",
+                "check_tr": "Önerilen bölgelerin zaman içinde kararlı kalıp kalmadığını kontrol et.",
+                "completed": False
+            },
+            {
+                "id": "limitations",
+                "title": "Limitations",
+                "title_tr": "Sınırlamalar",
+                "description": "Record assumptions affecting spatial variability.",
+                "description_tr": "Etkileyen varsayımları kaydedin: mekânsal değişkenlik.",
+                "check": "Check whether proposed zones remain stable over time.",
+                "check_tr": "Önerilen bölgelerin zaman içinde kararlı kalıp kalmadığını kontrol et.",
+                "completed": False
+            },
+            {
+                "id": "evidence",
+                "title": "Evidence",
+                "title_tr": "Kanıt",
+                "description": "Retain original observations for spatial variability.",
+                "description_tr": "Özgün gözlemleri saklayın: mekânsal değişkenlik.",
+                "check": "Check whether proposed zones remain stable over time.",
+                "check_tr": "Önerilen bölgelerin zaman içinde kararlı kalıp kalmadığını kontrol et.",
+                "completed": False
+            },
+            {
+                "id": "next",
+                "title": "Next experiment",
+                "title_tr": "Sonraki deney",
+                "description": "Change one variable at a time when studying spatial variability.",
+                "description_tr": "İncelerken bir seferde tek değişkeni değiştirin: mekânsal değişkenlik.",
+                "check": "Check whether proposed zones remain stable over time.",
+                "check_tr": "Önerilen bölgelerin zaman içinde kararlı kalıp kalmadığını kontrol et.",
+                "completed": False
+            }
+        ]
+    },
+    {
+        "project": "agromax",
+        "slug": "metadata",
+        "title": "Data provenance",
+        "title_tr": "Veri kaynağı takibi",
+        "subject": "acquisition metadata",
+        "subject_tr": "edinim bilgisi",
+        "method": "Record acquisition date, sensor and processing version.",
+        "method_tr": "Edinim tarihini, sensörü ve işleme sürümünü kaydet.",
+        "status": "Proposed study",
+        "status_tr": "Önerilen çalışma",
+        "sections": [
+            {
+                "id": "question",
+                "title": "Research question",
+                "title_tr": "Araştırma sorusu",
+                "description": "What can be learned from acquisition metadata.",
+                "description_tr": "Şu konudan ne öğrenilebilir: edinim bilgisi.",
+                "check": "Record acquisition date, sensor and processing version.",
+                "check_tr": "Edinim tarihini, sensörü ve işleme sürümünü kaydet.",
+                "completed": False
+            },
+            {
+                "id": "input",
+                "title": "Inputs",
+                "title_tr": "Girdiler",
+                "description": "Document the source and units of acquisition metadata.",
+                "description_tr": "Kaynağını ve birimlerini belgeleyin: edinim bilgisi.",
+                "check": "Record acquisition date, sensor and processing version.",
+                "check_tr": "Edinim tarihini, sensörü ve işleme sürümünü kaydet.",
+                "completed": False
+            },
+            {
+                "id": "baseline",
+                "title": "Baseline",
+                "title_tr": "Referans",
+                "description": "Establish a reproducible reference for acquisition metadata.",
+                "description_tr": "Tekrarlanabilir bir referans oluşturun: edinim bilgisi.",
+                "check": "Record acquisition date, sensor and processing version.",
+                "check_tr": "Edinim tarihini, sensörü ve işleme sürümünü kaydet.",
+                "completed": False
+            },
+            {
+                "id": "method",
+                "title": "Method",
+                "title_tr": "Yöntem",
+                "description": "Define a controlled procedure for acquisition metadata.",
+                "description_tr": "Kontrollü bir yöntem tanımlayın: edinim bilgisi.",
+                "check": "Record acquisition date, sensor and processing version.",
+                "check_tr": "Edinim tarihini, sensörü ve işleme sürümünü kaydet.",
+                "completed": False
+            },
+            {
+                "id": "validation",
+                "title": "Validation",
+                "title_tr": "Doğrulama",
+                "description": "Use independent checks for acquisition metadata.",
+                "description_tr": "Bağımsız kontroller kullanın: edinim bilgisi.",
+                "check": "Record acquisition date, sensor and processing version.",
+                "check_tr": "Edinim tarihini, sensörü ve işleme sürümünü kaydet.",
+                "completed": False
+            },
+            {
+                "id": "limitations",
+                "title": "Limitations",
+                "title_tr": "Sınırlamalar",
+                "description": "Record assumptions affecting acquisition metadata.",
+                "description_tr": "Etkileyen varsayımları kaydedin: edinim bilgisi.",
+                "check": "Record acquisition date, sensor and processing version.",
+                "check_tr": "Edinim tarihini, sensörü ve işleme sürümünü kaydet.",
+                "completed": False
+            },
+            {
+                "id": "evidence",
+                "title": "Evidence",
+                "title_tr": "Kanıt",
+                "description": "Retain original observations for acquisition metadata.",
+                "description_tr": "Özgün gözlemleri saklayın: edinim bilgisi.",
+                "check": "Record acquisition date, sensor and processing version.",
+                "check_tr": "Edinim tarihini, sensörü ve işleme sürümünü kaydet.",
+                "completed": False
+            },
+            {
+                "id": "next",
+                "title": "Next experiment",
+                "title_tr": "Sonraki deney",
+                "description": "Change one variable at a time when studying acquisition metadata.",
+                "description_tr": "İncelerken bir seferde tek değişkeni değiştirin: edinim bilgisi.",
+                "check": "Record acquisition date, sensor and processing version.",
+                "check_tr": "Edinim tarihini, sensörü ve işleme sürümünü kaydet.",
+                "completed": False
+            }
+        ]
+    },
+    {
+        "project": "yakamoz",
+        "slug": "drag",
+        "title": "Hydrodynamic drag",
+        "title_tr": "Hidrodinamik sürükleme",
+        "subject": "flow resistance",
+        "subject_tr": "akış direnci",
+        "method": "Compare simplified shapes at identical flow speeds in simulation.",
+        "method_tr": "Basitleştirilmiş şekilleri simülasyonda aynı akış hızlarında karşılaştır.",
+        "status": "Proposed study",
+        "status_tr": "Önerilen çalışma",
+        "sections": [
+            {
+                "id": "question",
+                "title": "Research question",
+                "title_tr": "Araştırma sorusu",
+                "description": "What can be learned from flow resistance.",
+                "description_tr": "Şu konudan ne öğrenilebilir: akış direnci.",
+                "check": "Compare simplified shapes at identical flow speeds in simulation.",
+                "check_tr": "Basitleştirilmiş şekilleri simülasyonda aynı akış hızlarında karşılaştır.",
+                "completed": False
+            },
+            {
+                "id": "input",
+                "title": "Inputs",
+                "title_tr": "Girdiler",
+                "description": "Document the source and units of flow resistance.",
+                "description_tr": "Kaynağını ve birimlerini belgeleyin: akış direnci.",
+                "check": "Compare simplified shapes at identical flow speeds in simulation.",
+                "check_tr": "Basitleştirilmiş şekilleri simülasyonda aynı akış hızlarında karşılaştır.",
+                "completed": False
+            },
+            {
+                "id": "baseline",
+                "title": "Baseline",
+                "title_tr": "Referans",
+                "description": "Establish a reproducible reference for flow resistance.",
+                "description_tr": "Tekrarlanabilir bir referans oluşturun: akış direnci.",
+                "check": "Compare simplified shapes at identical flow speeds in simulation.",
+                "check_tr": "Basitleştirilmiş şekilleri simülasyonda aynı akış hızlarında karşılaştır.",
+                "completed": False
+            },
+            {
+                "id": "method",
+                "title": "Method",
+                "title_tr": "Yöntem",
+                "description": "Define a controlled procedure for flow resistance.",
+                "description_tr": "Kontrollü bir yöntem tanımlayın: akış direnci.",
+                "check": "Compare simplified shapes at identical flow speeds in simulation.",
+                "check_tr": "Basitleştirilmiş şekilleri simülasyonda aynı akış hızlarında karşılaştır.",
+                "completed": False
+            },
+            {
+                "id": "validation",
+                "title": "Validation",
+                "title_tr": "Doğrulama",
+                "description": "Use independent checks for flow resistance.",
+                "description_tr": "Bağımsız kontroller kullanın: akış direnci.",
+                "check": "Compare simplified shapes at identical flow speeds in simulation.",
+                "check_tr": "Basitleştirilmiş şekilleri simülasyonda aynı akış hızlarında karşılaştır.",
+                "completed": False
+            },
+            {
+                "id": "limitations",
+                "title": "Limitations",
+                "title_tr": "Sınırlamalar",
+                "description": "Record assumptions affecting flow resistance.",
+                "description_tr": "Etkileyen varsayımları kaydedin: akış direnci.",
+                "check": "Compare simplified shapes at identical flow speeds in simulation.",
+                "check_tr": "Basitleştirilmiş şekilleri simülasyonda aynı akış hızlarında karşılaştır.",
+                "completed": False
+            },
+            {
+                "id": "evidence",
+                "title": "Evidence",
+                "title_tr": "Kanıt",
+                "description": "Retain original observations for flow resistance.",
+                "description_tr": "Özgün gözlemleri saklayın: akış direnci.",
+                "check": "Compare simplified shapes at identical flow speeds in simulation.",
+                "check_tr": "Basitleştirilmiş şekilleri simülasyonda aynı akış hızlarında karşılaştır.",
+                "completed": False
+            },
+            {
+                "id": "next",
+                "title": "Next experiment",
+                "title_tr": "Sonraki deney",
+                "description": "Change one variable at a time when studying flow resistance.",
+                "description_tr": "İncelerken bir seferde tek değişkeni değiştirin: akış direnci.",
+                "check": "Compare simplified shapes at identical flow speeds in simulation.",
+                "check_tr": "Basitleştirilmiş şekilleri simülasyonda aynı akış hızlarında karşılaştır.",
+                "completed": False
+            }
+        ]
+    },
+    {
+        "project": "yakamoz",
+        "slug": "frame",
+        "title": "Frame design",
+        "title_tr": "Gövde tasarımı",
+        "subject": "structural deformation",
+        "subject_tr": "yapısal deformasyon",
+        "method": "Evaluate load cases before selecting frame geometry.",
+        "method_tr": "Gövde geometrisini seçmeden önce yük durumlarını değerlendir.",
+        "status": "Proposed study",
+        "status_tr": "Önerilen çalışma",
+        "sections": [
+            {
+                "id": "question",
+                "title": "Research question",
+                "title_tr": "Araştırma sorusu",
+                "description": "What can be learned from structural deformation.",
+                "description_tr": "Şu konudan ne öğrenilebilir: yapısal deformasyon.",
+                "check": "Evaluate load cases before selecting frame geometry.",
+                "check_tr": "Gövde geometrisini seçmeden önce yük durumlarını değerlendir.",
+                "completed": False
+            },
+            {
+                "id": "input",
+                "title": "Inputs",
+                "title_tr": "Girdiler",
+                "description": "Document the source and units of structural deformation.",
+                "description_tr": "Kaynağını ve birimlerini belgeleyin: yapısal deformasyon.",
+                "check": "Evaluate load cases before selecting frame geometry.",
+                "check_tr": "Gövde geometrisini seçmeden önce yük durumlarını değerlendir.",
+                "completed": False
+            },
+            {
+                "id": "baseline",
+                "title": "Baseline",
+                "title_tr": "Referans",
+                "description": "Establish a reproducible reference for structural deformation.",
+                "description_tr": "Tekrarlanabilir bir referans oluşturun: yapısal deformasyon.",
+                "check": "Evaluate load cases before selecting frame geometry.",
+                "check_tr": "Gövde geometrisini seçmeden önce yük durumlarını değerlendir.",
+                "completed": False
+            },
+            {
+                "id": "method",
+                "title": "Method",
+                "title_tr": "Yöntem",
+                "description": "Define a controlled procedure for structural deformation.",
+                "description_tr": "Kontrollü bir yöntem tanımlayın: yapısal deformasyon.",
+                "check": "Evaluate load cases before selecting frame geometry.",
+                "check_tr": "Gövde geometrisini seçmeden önce yük durumlarını değerlendir.",
+                "completed": False
+            },
+            {
+                "id": "validation",
+                "title": "Validation",
+                "title_tr": "Doğrulama",
+                "description": "Use independent checks for structural deformation.",
+                "description_tr": "Bağımsız kontroller kullanın: yapısal deformasyon.",
+                "check": "Evaluate load cases before selecting frame geometry.",
+                "check_tr": "Gövde geometrisini seçmeden önce yük durumlarını değerlendir.",
+                "completed": False
+            },
+            {
+                "id": "limitations",
+                "title": "Limitations",
+                "title_tr": "Sınırlamalar",
+                "description": "Record assumptions affecting structural deformation.",
+                "description_tr": "Etkileyen varsayımları kaydedin: yapısal deformasyon.",
+                "check": "Evaluate load cases before selecting frame geometry.",
+                "check_tr": "Gövde geometrisini seçmeden önce yük durumlarını değerlendir.",
+                "completed": False
+            },
+            {
+                "id": "evidence",
+                "title": "Evidence",
+                "title_tr": "Kanıt",
+                "description": "Retain original observations for structural deformation.",
+                "description_tr": "Özgün gözlemleri saklayın: yapısal deformasyon.",
+                "check": "Evaluate load cases before selecting frame geometry.",
+                "check_tr": "Gövde geometrisini seçmeden önce yük durumlarını değerlendir.",
+                "completed": False
+            },
+            {
+                "id": "next",
+                "title": "Next experiment",
+                "title_tr": "Sonraki deney",
+                "description": "Change one variable at a time when studying structural deformation.",
+                "description_tr": "İncelerken bir seferde tek değişkeni değiştirin: yapısal deformasyon.",
+                "check": "Evaluate load cases before selecting frame geometry.",
+                "check_tr": "Gövde geometrisini seçmeden önce yük durumlarını değerlendir.",
+                "completed": False
+            }
+        ]
+    },
+    {
+        "project": "yakamoz",
+        "slug": "telemetry",
+        "title": "Telemetry",
+        "title_tr": "Telemetri",
+        "subject": "message latency and loss",
+        "subject_tr": "mesaj gecikmesi ve kaybı",
+        "method": "Measure communication reliability in a bench test.",
+        "method_tr": "Masaüstü testinde haberleşme güvenilirliğini ölç.",
+        "status": "Proposed study",
+        "status_tr": "Önerilen çalışma",
+        "sections": [
+            {
+                "id": "question",
+                "title": "Research question",
+                "title_tr": "Araştırma sorusu",
+                "description": "What can be learned from message latency and loss.",
+                "description_tr": "Şu konudan ne öğrenilebilir: mesaj gecikmesi ve kaybı.",
+                "check": "Measure communication reliability in a bench test.",
+                "check_tr": "Masaüstü testinde haberleşme güvenilirliğini ölç.",
+                "completed": False
+            },
+            {
+                "id": "input",
+                "title": "Inputs",
+                "title_tr": "Girdiler",
+                "description": "Document the source and units of message latency and loss.",
+                "description_tr": "Kaynağını ve birimlerini belgeleyin: mesaj gecikmesi ve kaybı.",
+                "check": "Measure communication reliability in a bench test.",
+                "check_tr": "Masaüstü testinde haberleşme güvenilirliğini ölç.",
+                "completed": False
+            },
+            {
+                "id": "baseline",
+                "title": "Baseline",
+                "title_tr": "Referans",
+                "description": "Establish a reproducible reference for message latency and loss.",
+                "description_tr": "Tekrarlanabilir bir referans oluşturun: mesaj gecikmesi ve kaybı.",
+                "check": "Measure communication reliability in a bench test.",
+                "check_tr": "Masaüstü testinde haberleşme güvenilirliğini ölç.",
+                "completed": False
+            },
+            {
+                "id": "method",
+                "title": "Method",
+                "title_tr": "Yöntem",
+                "description": "Define a controlled procedure for message latency and loss.",
+                "description_tr": "Kontrollü bir yöntem tanımlayın: mesaj gecikmesi ve kaybı.",
+                "check": "Measure communication reliability in a bench test.",
+                "check_tr": "Masaüstü testinde haberleşme güvenilirliğini ölç.",
+                "completed": False
+            },
+            {
+                "id": "validation",
+                "title": "Validation",
+                "title_tr": "Doğrulama",
+                "description": "Use independent checks for message latency and loss.",
+                "description_tr": "Bağımsız kontroller kullanın: mesaj gecikmesi ve kaybı.",
+                "check": "Measure communication reliability in a bench test.",
+                "check_tr": "Masaüstü testinde haberleşme güvenilirliğini ölç.",
+                "completed": False
+            },
+            {
+                "id": "limitations",
+                "title": "Limitations",
+                "title_tr": "Sınırlamalar",
+                "description": "Record assumptions affecting message latency and loss.",
+                "description_tr": "Etkileyen varsayımları kaydedin: mesaj gecikmesi ve kaybı.",
+                "check": "Measure communication reliability in a bench test.",
+                "check_tr": "Masaüstü testinde haberleşme güvenilirliğini ölç.",
+                "completed": False
+            },
+            {
+                "id": "evidence",
+                "title": "Evidence",
+                "title_tr": "Kanıt",
+                "description": "Retain original observations for message latency and loss.",
+                "description_tr": "Özgün gözlemleri saklayın: mesaj gecikmesi ve kaybı.",
+                "check": "Measure communication reliability in a bench test.",
+                "check_tr": "Masaüstü testinde haberleşme güvenilirliğini ölç.",
+                "completed": False
+            },
+            {
+                "id": "next",
+                "title": "Next experiment",
+                "title_tr": "Sonraki deney",
+                "description": "Change one variable at a time when studying message latency and loss.",
+                "description_tr": "İncelerken bir seferde tek değişkeni değiştirin: mesaj gecikmesi ve kaybı.",
+                "check": "Measure communication reliability in a bench test.",
+                "check_tr": "Masaüstü testinde haberleşme güvenilirliğini ölç.",
+                "completed": False
+            }
+        ]
+    },
+    {
+        "project": "yakamoz",
+        "slug": "depth",
+        "title": "Depth measurement",
+        "title_tr": "Derinlik ölçümü",
+        "subject": "pressure sensor observations",
+        "subject_tr": "basınç sensörü gözlemleri",
+        "method": "Compare sensor readings with a known shallow-water reference.",
+        "method_tr": "Sensör okumalarını bilinen sığ su referansıyla karşılaştır.",
+        "status": "Proposed study",
+        "status_tr": "Önerilen çalışma",
+        "sections": [
+            {
+                "id": "question",
+                "title": "Research question",
+                "title_tr": "Araştırma sorusu",
+                "description": "What can be learned from pressure sensor observations.",
+                "description_tr": "Şu konudan ne öğrenilebilir: basınç sensörü gözlemleri.",
+                "check": "Compare sensor readings with a known shallow-water reference.",
+                "check_tr": "Sensör okumalarını bilinen sığ su referansıyla karşılaştır.",
+                "completed": False
+            },
+            {
+                "id": "input",
+                "title": "Inputs",
+                "title_tr": "Girdiler",
+                "description": "Document the source and units of pressure sensor observations.",
+                "description_tr": "Kaynağını ve birimlerini belgeleyin: basınç sensörü gözlemleri.",
+                "check": "Compare sensor readings with a known shallow-water reference.",
+                "check_tr": "Sensör okumalarını bilinen sığ su referansıyla karşılaştır.",
+                "completed": False
+            },
+            {
+                "id": "baseline",
+                "title": "Baseline",
+                "title_tr": "Referans",
+                "description": "Establish a reproducible reference for pressure sensor observations.",
+                "description_tr": "Tekrarlanabilir bir referans oluşturun: basınç sensörü gözlemleri.",
+                "check": "Compare sensor readings with a known shallow-water reference.",
+                "check_tr": "Sensör okumalarını bilinen sığ su referansıyla karşılaştır.",
+                "completed": False
+            },
+            {
+                "id": "method",
+                "title": "Method",
+                "title_tr": "Yöntem",
+                "description": "Define a controlled procedure for pressure sensor observations.",
+                "description_tr": "Kontrollü bir yöntem tanımlayın: basınç sensörü gözlemleri.",
+                "check": "Compare sensor readings with a known shallow-water reference.",
+                "check_tr": "Sensör okumalarını bilinen sığ su referansıyla karşılaştır.",
+                "completed": False
+            },
+            {
+                "id": "validation",
+                "title": "Validation",
+                "title_tr": "Doğrulama",
+                "description": "Use independent checks for pressure sensor observations.",
+                "description_tr": "Bağımsız kontroller kullanın: basınç sensörü gözlemleri.",
+                "check": "Compare sensor readings with a known shallow-water reference.",
+                "check_tr": "Sensör okumalarını bilinen sığ su referansıyla karşılaştır.",
+                "completed": False
+            },
+            {
+                "id": "limitations",
+                "title": "Limitations",
+                "title_tr": "Sınırlamalar",
+                "description": "Record assumptions affecting pressure sensor observations.",
+                "description_tr": "Etkileyen varsayımları kaydedin: basınç sensörü gözlemleri.",
+                "check": "Compare sensor readings with a known shallow-water reference.",
+                "check_tr": "Sensör okumalarını bilinen sığ su referansıyla karşılaştır.",
+                "completed": False
+            },
+            {
+                "id": "evidence",
+                "title": "Evidence",
+                "title_tr": "Kanıt",
+                "description": "Retain original observations for pressure sensor observations.",
+                "description_tr": "Özgün gözlemleri saklayın: basınç sensörü gözlemleri.",
+                "check": "Compare sensor readings with a known shallow-water reference.",
+                "check_tr": "Sensör okumalarını bilinen sığ su referansıyla karşılaştır.",
+                "completed": False
+            },
+            {
+                "id": "next",
+                "title": "Next experiment",
+                "title_tr": "Sonraki deney",
+                "description": "Change one variable at a time when studying pressure sensor observations.",
+                "description_tr": "İncelerken bir seferde tek değişkeni değiştirin: basınç sensörü gözlemleri.",
+                "check": "Compare sensor readings with a known shallow-water reference.",
+                "check_tr": "Sensör okumalarını bilinen sığ su referansıyla karşılaştır.",
+                "completed": False
+            }
+        ]
+    },
+    {
+        "project": "yakamoz",
+        "slug": "lighting",
+        "title": "Lighting geometry",
+        "title_tr": "Aydınlatma geometrisi",
+        "subject": "light scattering",
+        "subject_tr": "ışık saçılması",
+        "method": "Compare illumination placement using the same test scene.",
+        "method_tr": "Aydınlatma konumlarını aynı test sahnesiyle karşılaştır.",
+        "status": "Proposed study",
+        "status_tr": "Önerilen çalışma",
+        "sections": [
+            {
+                "id": "question",
+                "title": "Research question",
+                "title_tr": "Araştırma sorusu",
+                "description": "What can be learned from light scattering.",
+                "description_tr": "Şu konudan ne öğrenilebilir: ışık saçılması.",
+                "check": "Compare illumination placement using the same test scene.",
+                "check_tr": "Aydınlatma konumlarını aynı test sahnesiyle karşılaştır.",
+                "completed": False
+            },
+            {
+                "id": "input",
+                "title": "Inputs",
+                "title_tr": "Girdiler",
+                "description": "Document the source and units of light scattering.",
+                "description_tr": "Kaynağını ve birimlerini belgeleyin: ışık saçılması.",
+                "check": "Compare illumination placement using the same test scene.",
+                "check_tr": "Aydınlatma konumlarını aynı test sahnesiyle karşılaştır.",
+                "completed": False
+            },
+            {
+                "id": "baseline",
+                "title": "Baseline",
+                "title_tr": "Referans",
+                "description": "Establish a reproducible reference for light scattering.",
+                "description_tr": "Tekrarlanabilir bir referans oluşturun: ışık saçılması.",
+                "check": "Compare illumination placement using the same test scene.",
+                "check_tr": "Aydınlatma konumlarını aynı test sahnesiyle karşılaştır.",
+                "completed": False
+            },
+            {
+                "id": "method",
+                "title": "Method",
+                "title_tr": "Yöntem",
+                "description": "Define a controlled procedure for light scattering.",
+                "description_tr": "Kontrollü bir yöntem tanımlayın: ışık saçılması.",
+                "check": "Compare illumination placement using the same test scene.",
+                "check_tr": "Aydınlatma konumlarını aynı test sahnesiyle karşılaştır.",
+                "completed": False
+            },
+            {
+                "id": "validation",
+                "title": "Validation",
+                "title_tr": "Doğrulama",
+                "description": "Use independent checks for light scattering.",
+                "description_tr": "Bağımsız kontroller kullanın: ışık saçılması.",
+                "check": 
