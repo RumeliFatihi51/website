@@ -2012,4 +2012,225 @@ RESEARCH = [
             {
                 "id": "next",
                 "title": "Next experiment",
-                "title_tr": "Sonraki 
+                "title_tr": "Sonraki deney",
+                "description": "Change one variable at a time when studying phase offsets between joints.",
+                "description_tr": "İncelerken bir seferde tek değişkeni değiştirin: eklemler arası faz farkları.",
+                "check": "Compare simulated gait patterns on defined terrain.",
+                "check_tr": "Simüle edilen hareket örüntülerini tanımlı zeminde karşılaştır.",
+                "completed": False
+            }
+        ]
+    },
+    {
+        "project": "roboserpentis",
+        "slug": "modularity",
+        "title": "Module interfaces",
+        "title_tr": "Modül arayüzleri",
+        "subject": "mechanical and electrical interfaces",
+        "subject_tr": "mekanik ve elektriksel arayüzler",
+        "method": "Define repeatable interfaces before building multiple modules.",
+        "method_tr": "Birden çok modül üretmeden önce tekrarlanabilir arayüzleri tanımla.",
+        "status": "Proposed study",
+        "status_tr": "Önerilen çalışma",
+        "sections": [
+            {
+                "id": "question",
+                "title": "Research question",
+                "title_tr": "Araştırma sorusu",
+                "description": "What can be learned from mechanical and electrical interfaces.",
+                "description_tr": "Şu konudan ne öğrenilebilir: mekanik ve elektriksel arayüzler.",
+                "check": "Define repeatable interfaces before building multiple modules.",
+                "check_tr": "Birden çok modül üretmeden önce tekrarlanabilir arayüzleri tanımla.",
+                "completed": False
+            },
+            {
+                "id": "input",
+                "title": "Inputs",
+                "title_tr": "Girdiler",
+                "description": "Document the source and units of mechanical and electrical interfaces.",
+                "description_tr": "Kaynağını ve birimlerini belgeleyin: mekanik ve elektriksel arayüzler.",
+                "check": "Define repeatable interfaces before building multiple modules.",
+                "check_tr": "Birden çok modül üretmeden önce tekrarlanabilir arayüzleri tanımla.",
+                "completed": False
+            },
+            {
+                "id": "baseline",
+                "title": "Baseline",
+                "title_tr": "Referans",
+                "description": "Establish a reproducible reference for mechanical and electrical interfaces.",
+                "description_tr": "Tekrarlanabilir bir referans oluşturun: mekanik ve elektriksel arayüzler.",
+                "check": "Define repeatable interfaces before building multiple modules.",
+                "check_tr": "Birden çok modül üretmeden önce tekrarlanabilir arayüzleri tanımla.",
+                "completed": False
+            },
+            {
+                "id": "method",
+                "title": "Method",
+                "title_tr": "Yöntem",
+                "description": "Define a controlled procedure for mechanical and electrical interfaces.",
+                "description_tr": "Kontrollü bir yöntem tanımlayın: mekanik ve elektriksel arayüzler.",
+                "check": "Define repeatable interfaces before building multiple modules.",
+                "check_tr": "Birden çok modül üretmeden önce tekrarlanabilir arayüzleri tanımla.",
+                "completed": False
+            },
+            {
+                "id": "validation",
+                "title": "Validation",
+                "title_tr": "Doğrulama",
+                "description": "Use independent checks for mechanical and electrical interfaces.",
+                "description_tr": "Bağımsız kontroller kullanın: mekanik ve elektriksel arayüzler.",
+                "check": "Define repeatable interfaces before building multiple modules.",
+                "check_tr": "Birden çok modül üretmeden önce tekrarlanabilir arayüzleri tanımla.",
+                "completed": False
+            },
+            {
+                "id": "limitations",
+                "title": "Limitations",
+                "title_tr": "Sınırlamalar",
+                "description": "Record assumptions affecting mechanical and electrical interfaces.",
+                "description_tr": "Etkileyen varsayımları kaydedin: mekanik ve elektriksel arayüzler.",
+                "check": "Define repeatable interfaces before building multiple modules.",
+                "check_tr": "Birden çok modül üretmeden önce tekrarlanabilir arayüzleri tanımla.",
+                "completed": False
+            },
+            {
+                "id": "evidence",
+                "title": "Evidence",
+                "title_tr": "Kanıt",
+                "description": "Retain original observations for mechanical and electrical interfaces.",
+                "description_tr": "Özgün gözlemleri saklayın: mekanik ve elektriksel arayüzler.",
+                "check": "Define repeatable interfaces before building multiple modules.",
+                "check_tr": "Birden çok modül üretmeden önce tekrarlanabilir arayüzleri tanımla.",
+                "completed": False
+            },
+            {
+                "id": "next",
+                "title": "Next experiment",
+                "title_tr": "Sonraki deney",
+                "description": "Change one variable at a time when studying mechanical and electrical interfaces.",
+                "description_tr": "İncelerken bir seferde tek değişkeni değiştirin: mekanik ve elektriksel arayüzler.",
+                "check": "Define repeatable interfaces before building multiple modules.",
+                "check_tr": "Birden çok modül üretmeden önce tekrarlanabilir arayüzleri tanımla.",
+                "completed": False
+            }
+        ]
+    },
+    {
+        "project": "roboserpentis",
+        "slug": "power",
+        "title": "Power budget",
+        "title_tr": "Güç bütçesi",
+        "subject": "current demand",
+        "subject_tr": "akım ihtiyacı",
+        "method": "Compare estimated load with component ratings.",
+        "method_tr": "Tahmini yükü bileşen değerleriyle karşılaştır.",
+        "status": "Proposed study",
+        "status_tr": "Önerilen çalışma",
+        "sections": [
+            {
+                "id": "question",
+                "title": "Research question",
+                "title_tr": "Araştırma sorusu",
+                "description": "What can be learned from current demand.",
+                "description_tr": "Şu konudan ne öğrenilebilir: akım ihtiyacı.",
+                "check": "Compare estimated load with component ratings.",
+                "check_tr": "Tahmini yükü bileşen değerleriyle karşılaştır.",
+                "completed": False
+            },
+            {
+                "id": "input",
+                "title": "Inputs",
+                "title_tr": "Girdiler",
+                "description": "Document the source and units of current demand.",
+                "description_tr": "Kaynağını ve birimlerini belgeleyin: akım ihtiyacı.",
+                "check": "Compare estimated load with component ratings.",
+                "check_tr": "Tahmini yükü bileşen değerleriyle karşılaştır.",
+                "completed": False
+            },
+            {
+                "id": "baseline",
+                "title": "Baseline",
+                "title_tr": "Referans",
+                "description": "Establish a reproducible reference for current demand.",
+                "description_tr": "Tekrarlanabilir bir referans oluşturun: akım ihtiyacı.",
+                "check": "Compare estimated load with component ratings.",
+                "check_tr": "Tahmini yükü bileşen değerleriyle karşılaştır.",
+                "completed": False
+            },
+            {
+                "id": "method",
+                "title": "Method",
+                "title_tr": "Yöntem",
+                "description": "Define a controlled procedure for current demand.",
+                "description_tr": "Kontrollü bir yöntem tanımlayın: akım ihtiyacı.",
+                "check": "Compare estimated load with component ratings.",
+                "check_tr": "Tahmini yükü bileşen değerleriyle karşılaştır.",
+                "completed": False
+            },
+            {
+                "id": "validation",
+                "title": "Validation",
+                "title_tr": "Doğrulama",
+                "description": "Use independent checks for current demand.",
+                "description_tr": "Bağımsız kontroller kullanın: akım ihtiyacı.",
+                "check": "Compare estimated load with component ratings.",
+                "check_tr": "Tahmini yükü bileşen değerleriyle karşılaştır.",
+                "completed": False
+            },
+            {
+                "id": "limitations",
+                "title": "Limitations",
+                "title_tr": "Sınırlamalar",
+                "description": "Record assumptions affecting current demand.",
+                "description_tr": "Etkileyen varsayımları kaydedin: akım ihtiyacı.",
+                "check": "Compare estimated load with component ratings.",
+                "check_tr": "Tahmini yükü bileşen değerleriyle karşılaştır.",
+                "completed": False
+            },
+            {
+                "id": "evidence",
+                "title": "Evidence",
+                "title_tr": "Kanıt",
+                "description": "Retain original observations for current demand.",
+                "description_tr": "Özgün gözlemleri saklayın: akım ihtiyacı.",
+                "check": "Compare estimated load with component ratings.",
+                "check_tr": "Tahmini yükü bileşen değerleriyle karşılaştır.",
+                "completed": False
+            },
+            {
+                "id": "next",
+                "title": "Next experiment",
+                "title_tr": "Sonraki deney",
+                "description": "Change one variable at a time when studying current demand.",
+                "description_tr": "İncelerken bir seferde tek değişkeni değiştirin: akım ihtiyacı.",
+                "check": "Compare estimated load with component ratings.",
+                "check_tr": "Tahmini yükü bileşen değerleriyle karşılaştır.",
+                "completed": False
+            }
+        ]
+    },
+    {
+        "project": "roboserpentis",
+        "slug": "sensing",
+        "title": "Environmental sensing",
+        "title_tr": "Çevresel algılama",
+        "subject": "sensor coverage",
+        "subject_tr": "sensör kapsaması",
+        "method": "Identify blind spots in a controlled environment.",
+        "method_tr": "Kontrollü ortamda kör noktaları belirle.",
+        "status": "Proposed study",
+        "status_tr": "Önerilen çalışma",
+        "sections": [
+            {
+                "id": "question",
+                "title": "Research question",
+                "title_tr": "Araştırma sorusu",
+                "description": "What can be learned from sensor coverage.",
+                "description_tr": "Şu konudan ne öğrenilebilir: sensör kapsaması.",
+                "check": "Identify blind spots in a controlled environment.",
+                "check_tr": "Kontrollü ortamda kör noktaları belirle.",
+                "completed": False
+            },
+            {
+                "id": "input",
+                "title": 
