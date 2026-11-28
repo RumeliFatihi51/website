@@ -1,7 +1,3 @@
-"""Single-file portfolio. Python 3.10+. Run: python portfolio.py
-Optional static export: python portfolio.py --export
-Edit the CONTENT section below. No third-party packages required.
-"""
 from http .server import BaseHTTPRequestHandler ,ThreadingHTTPServer 
 from html import escape 
 from urllib .parse import urlsplit 
